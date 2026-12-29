@@ -225,7 +225,7 @@ function App() {
               }
             />
 
-            {/* ─── OTO 1 & 2 — Party Creator Unlimited ─── */}
+            {/* ─── OTO 1 & 2 — Unlimited Silver & Gold ─── */}
             <Route
               path="/unlimited"
               element={
@@ -237,39 +237,43 @@ function App() {
               }
             />
 
+            {/* ─── OTO 3 & 4 — AI Marketplace Mastery ─── */}
             <Route
               path="/marketplace-mastery"
               element={
                 <PrivateRoute>
-                  <FeatureRoute feature="Marketplace Mastery">
+                  <FeatureRoute feature="MarketplaceMastery">
                     <MarketplaceMastery />
                   </FeatureRoute>
                 </PrivateRoute>
               }
             />
 
+            {/* ─── OTO 5 — AI Client Profit Finder ─── */}
             <Route
               path="/client-profit-finder"
               element={
                 <PrivateRoute>
-                  <FeatureRoute feature="Client Profit Finder">
+                  <FeatureRoute feature="ClientProfitFinder">
                     <ClientProfitFinder />
                   </FeatureRoute>
                 </PrivateRoute>
               }
             />
 
+            {/* ─── OTO 6 — AI Traffic & Marketing ─── */}
             <Route
               path="/traffic-marketing"
               element={
                 <PrivateRoute>
-                  <FeatureRoute feature="TrafficMarketing">
+                  <FeatureRoute feature="TrafficMarketingSilver">
                     <TrafficMarketingSilver />
                   </FeatureRoute>
                 </PrivateRoute>
               }
             />
 
+            {/* ─── OTO 7 & 8 — AI Sales Page Studio ─── */}
             <Route
               path="/sales-page-studio"
               element={
@@ -281,6 +285,7 @@ function App() {
               }
             />
 
+            {/* ─── OTO 9 & 10 — DFY Digital Empire ─── */}
             <Route
               path="/dfy-empire"
               element={
