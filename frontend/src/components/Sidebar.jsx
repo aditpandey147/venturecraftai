@@ -2,7 +2,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
-import { useFeatures } from "../hooks/useFeatures";
+import { useFeatures } from "../hooks/useFeature";
 import logo from "../assets/sidebar-logo.png";
 import api from "../services/api";
 import {
