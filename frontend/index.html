@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary Meta Tags -->
+    <title>VentureCraft AI — Create, Package, Launch &amp; Sell</title>
+    <meta name="title" content="VentureCraft AI — Create, Package, Launch &amp; Sell" />
+    <meta name="description" content="VentureCraft AI helps you turn business ideas into customizable, ready-to-sell business starter kits with AI-powered branding, business plans, marketing materials, and digital product bundles." />
+    <meta name="keywords" content="VentureCraft AI, AI business kit creator, business starter kits, business plan generator, branding studio, marketing kit creator, digital product creation, business templates, digital product bundles" />
+    <meta name="author" content="VentureCraft AI" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="language" content="English" />
+    <meta name="theme-color" content="#180c48" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="VentureCraft AI" />
+    <meta property="og:url" content="https://venturecraft.albinolabs.com/" />
+
+    <meta property="og:title" content="VentureCraft AI — Create, Package, Launch &amp; Sell" />
+    <meta property="og:description" content="Create, customize, and package business starter kits, branding assets, marketing materials, and digital products with AI." />
+
+
+
+    <meta property="og:image" content="https://venturecraft.albinolabs.com/og-image.png" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://venturecraft.albinolabs.com/" />
+    <meta name="twitter:image" content="https://venturecraft.albinolabs.com/og-image.png" />
+
+
+    <meta name="twitter:title" content="VentureCraft AI — Create, Package, Launch &amp; Sell" />
+    <meta name="twitter:description" content="Create, customize, and package business starter kits, branding assets, marketing materials, and digital products with AI." />
+
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://venturecraft.albinolabs.com/" />
+
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Structured Data / Schema.org -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "VentureCraft AI",
+        "url": "https://venturecraft.albinolabs.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "description": "AI-powered business creation studio for creating customizable business starter kits, branding assets, marketing materials, and digital product bundles."
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "VentureCraft AI",
+        "url": "https://venturecraft.albinolabs.com/",
+        "description": "AI-powered business starter kit and digital product creation platform."
+      }
+    </script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              // VentureCraft AI brand palette — Light Purple with Golden Accents
+              bg:           '#faf9ff',
+              panel:        '#ffffff',
+              panelDeep:    '#fbfaff',
+              panelSoft:    '#f5f0ff',
+              input:        '#ffffff',
+              textarea:     '#ffffff',
+              border:       '#e8e2f8',
+              borderSoft:   '#e8e2f8',
+              borderDark:   '#ded7fa',
+              violet:       '#7620e8',
+              violetHover:  '#8c1aff',
+              pink:         '#ec0b89',
+              pinkSoft:     '#fff1f8',
+              amber:        '#ffdb00',
+              amberFill:    '#ffc62d',
+              text:         '#151032',
+              textMuted:    '#62558f',
+              textDim:      '#8b7fb3',
+              ink:          '#1a1243',
+              danger:       '#dc2626',
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['"Playfair Display"', 'Georgia', 'serif'],
+              heading: ['Inter', 'sans-serif'],
+            },
+            fontSize: {
+              // Global font size scale — matches HTML reference
+              'xs':    ['12px', { lineHeight: '1.4' }],
+              'sm':    ['13px', { lineHeight: '1.5' }],
+              'base':  ['14px', { lineHeight: '1.6' }],
+              'md':    ['15px', { lineHeight: '1.6' }],
+              'lg':    ['16px', { lineHeight: '1.6' }],
+              'xl':    ['17px', { lineHeight: '1.5' }],
+              '2xl':   ['19px', { lineHeight: '1.4' }],
+              '3xl':   ['22px', { lineHeight: '1.3' }],
+              '4xl':   ['26px', { lineHeight: '1.2' }],
+              '5xl':   ['30px', { lineHeight: '1.15' }],
+              '6xl':   ['34px', { lineHeight: '1.1' }],
+              '7xl':   ['40px', { lineHeight: '1.05' }],
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-in-out',
+              'slide-up': 'slideUp 0.5s ease-out',
+              'bounce-slow': 'bounce 2s infinite',
+              'pulse-slow': 'pulse 3s ease-in-out infinite',
+              'float': 'float 6s ease-in-out infinite',
+              'shine': 'shine 2s linear infinite',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              slideUp: {
+                '0%': { transform: 'translateY(20px)', opacity: '0' },
+                '100%': { transform: 'translateY(0)', opacity: '1' },
+              },
+              float: {
+                '0%, 100%': { transform: 'translateY(0px)' },
+                '50%': { transform: 'translateY(-10px)' },
+              },
+              shine: {
+                '0%': { backgroundPosition: '200% center' },
+                '100%': { backgroundPosition: '-200% center' },
+              },
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      /* ================================================================
+         SCROLLBAR — VentureCraft AI (violet on light)
+         ================================================================ */
+      ::-webkit-scrollbar { width: 10px; height: 10px; }
+      ::-webkit-scrollbar-track { background: #fbfaff; border-radius: 10px; }
+      ::-webkit-scrollbar-thumb {
+        background: linear-gradient(180deg, #b944ff 0%, #7620e8 50%, #5b00ce 100%);
+        border-radius: 10px;
+        border: 2px solid #fbfaff;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: linear-gradient(180deg, #c76aff 0%, #8c1aff 50%, #7620e8 100%);
+      }
+      ::-webkit-scrollbar-corner { background: #fbfaff; }
+      * { scrollbar-width: thin; scrollbar-color: #7620e8 #fbfaff; }
+
+      html { scroll-behavior: smooth; }
+
+      /* ================================================================
+         PAGE BASE + GLOBAL FONTS
+         ================================================================ */
+      html, body {
+        background: #faf9ff;
+        color: #151032;
+        font-family: 'Inter', sans-serif;
+        font-size: 14px; /* ← matches HTML base */
+      }
+
+      /* ================================================================
+         HEADINGS — Inter (matches HTML, NOT Playfair)
+         Sizes match the HTML reference scale
+         ================================================================ */
+      h1, h2, h3, h4, h5, h6,
+      .heading, .heading-1, .heading-2, .heading-3,
+      .mm-serif, .mm-heading, .font-heading {
+        font-family: 'Inter', -apple-system, sans-serif !important;
+      }
+
+      h1 { font-size: 27px; line-height: 32px; font-weight: 800; letter-spacing: -1.1px; }
+      h2 { font-size: 22px; line-height: 28px; font-weight: 800; letter-spacing: -0.7px; }
+      h3 { font-size: 19px; line-height: 24px; font-weight: 800; letter-spacing: -0.6px; }
+      h4 { font-size: 17px; line-height: 22px; font-weight: 700; letter-spacing: -0.4px; }
+      h5 { font-size: 15px; line-height: 20px; font-weight: 700; letter-spacing: -0.2px; }
+      h6 { font-size: 14px; line-height: 18px; font-weight: 700; }
+
+      /* Body paragraphs stay Inter */
+      p, span, a, li, div, label, input, textarea, select, button {
+        font-family: inherit;
+      }
+
+      /* Gradient text — violet/pink */
+      .gradient-text {
+        background: linear-gradient(90deg, #ed008e, #db007c);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      /* Primary gradient — violet */
+      .gradient-primary {
+        background: linear-gradient(110deg, #d634ef 0%, #8e15e5 50%, #4d00af 100%);
+      }
+
+      /* Soft radial glow background */
+      .gradient-bg {
+        background:
+          radial-gradient(ellipse 42% 45% at 7% 12%, #f9f6ff 0%, transparent 100%),
+          radial-gradient(ellipse 40% 44% at 72% 45%, #fce7fa 0%, transparent 100%),
+          radial-gradient(ellipse 65% 44% at 5% 100%, #e6a3ff 0%, transparent 100%),
+          linear-gradient(125deg, #f9efff 5%, #eec8fa 56%, #d79af6 100%);
+      }
+
+      /* Loader */
+      .loader {
+        border: 3px solid rgba(118,32,232,.15);
+        border-top: 3px solid #7620e8;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        animation: spin 1s linear infinite;
+      }
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+
+      .card-hover { transition: all 0.3s ease; }
+      .card-hover:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(118,32,232,.12),
+                    0 10px 10px -5px rgba(236,11,137,.06);
+      }
+
+      .accent-glow { box-shadow: 0 0 30px rgba(118,32,232,.2); }
+      .accent-glow:hover { box-shadow: 0 0 50px rgba(118,32,232,.35); }
+
+      .bg-grid-pattern {
+        background-image:
+          linear-gradient(rgba(118,32,232,0.04) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(118,32,232,0.04) 1px, transparent 1px);
+        background-size: 30px 30px;
+      }
+    </style>
+  </head>
+  <body class="gradient-bg font-sans antialiased" style="color:#151032;">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 px-4 py-2 rounded-lg z-50 font-medium" style="background: linear-gradient(110deg, #d634ef 0%, #8e15e5 50%, #4d00af 100%); color:#ffffff;">
+      Skip to main content
+    </a>
+
+    <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+      <div class="absolute top-10 left-10 w-3 h-3 rounded-full animate-float" style="background:#7620e8; opacity:.18; animation-delay:0s;"></div>
+      <div class="absolute top-40 right-20 w-4 h-4 rounded-full animate-float" style="background:#ec0b89; opacity:.14; animation-delay:1s;"></div>
+      <div class="absolute bottom-20 left-1/4 w-5 h-5 rounded-full animate-float" style="background:#b944ff; opacity:.10; animation-delay:2s;"></div>
+      <div class="absolute top-1/2 left-10 w-2 h-2 rounded-full animate-float" style="background:#7620e8; opacity:.22; animation-delay:.5s;"></div>
+      <div class="absolute bottom-40 right-10 w-6 h-6 rounded-full animate-float" style="background:#d634ef; opacity:.10; animation-delay:1.5s;"></div>
+      <div class="absolute top-20 left-1/2 w-3 h-3 rounded-full animate-float" style="background:#5b00ce; opacity:.14; animation-delay:2.5s;"></div>
+    </div>
+
+    <main id="main-content" class="relative z-10">
+      <div id="root"></div>
+    </main>
+
+    <noscript>
+      <div style="padding: 60px 20px; text-align: center; font-family: Inter, sans-serif; max-width: 600px; margin: 0 auto; background:#faf9ff; color:#151032;">
+        <div style="background: linear-gradient(110deg, #d634ef, #4d00af); width: 60px; height: 60px; border-radius: 16px; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; font-size: 30px; box-shadow: 0 8px 24px rgba(118,32,232,.3);">✦</div>
+        <h1 style="font-family: Inter, sans-serif; font-size: 32px; font-weight: 800; color: #151032; margin-bottom: 12px;">VentureCraft AI</h1>
+        <p style="font-size: 16px; color: #62558f; margin-bottom: 8px; line-height: 1.7;">
+          Create. Package. Launch. Sell.
+        </p>
+        <p style="font-size: 14px; color: #8b7fb3; margin-bottom: 32px; line-height: 1.6;">
+          Turn any business idea into a complete, ready-to-sell business kit with the power of AI. Enable JavaScript to use VentureCraft AI.
+        </p>
+        <a href="/login" style="display: inline-block; background: linear-gradient(110deg, #d634ef 0%, #8e15e5 50%, #4d00af 100%); color: #ffffff; padding: 16px 32px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 16px; box-shadow: 0 8px 24px rgba(118,32,232,.35);">
+          Back to Sign In →
+        </a>
+        <div style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #e8e2f8;">
+          <p style="font-size: 12px; color: #8b7fb3;">© 2026 VentureCraft AI. All rights reserved.</p>
+        </div>
+      </div>
+    </noscript>
+
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

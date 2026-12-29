@@ -1,0 +1,3805 @@
+[
+  {
+    "id": "business-residential-cleaning",
+    "title": "Residential Cleaning Business",
+    "templateTitle": "Residential Cleaning Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Residential Cleaning Business, featuring ivory quartz counter, microfiber cloth, spray bottle, room-by-room checklist.",
+    "imagePath": "business-kits/business-residential-cleaning.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Residential Cleaning Business",
+      "category": "Home & Local Services",
+      "audience": "Potential customers of a residential cleaning business",
+      "notes": "Create a practical starter kit for Residential Cleaning Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-commercial-cleaning",
+    "title": "Commercial Cleaning Business",
+    "templateTitle": "Commercial Cleaning Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Commercial Cleaning Business, featuring office lobby, industrial floor scrubber, janitorial cart, service proposal and inspection folio.",
+    "imagePath": "business-kits/business-commercial-cleaning.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Commercial Cleaning Business",
+      "category": "Home & Local Services",
+      "audience": "Potential customers of a commercial cleaning business",
+      "notes": "Create a practical starter kit for Commercial Cleaning Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-home-bakery",
+    "title": "Home Bakery Business",
+    "templateTitle": "Home Bakery Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Home Bakery Business, featuring sourdough, pastry box, proofing basket, order form and recipe cards.",
+    "imagePath": "business-kits/business-home-bakery.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Home Bakery Business",
+      "category": "Food & Beverage",
+      "audience": "Potential customers of a home bakery business",
+      "notes": "Create a practical starter kit for Home Bakery Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-photography",
+    "title": "Photography Business",
+    "templateTitle": "Photography Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Photography Business, featuring mirrorless camera, architecture contact prints and project agreement.",
+    "imagePath": "business-kits/business-photography.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Photography Business",
+      "category": "Creative Services",
+      "audience": "Potential customers of a photography business",
+      "notes": "Create a practical starter kit for Photography Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-wedding-photography",
+    "title": "Wedding Photography Business",
+    "templateTitle": "Wedding Photography Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Wedding Photography Business, featuring blush wedding album, silk ribbon, shot timeline and ivory pricing folio.",
+    "imagePath": "business-kits/business-wedding-photography.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Wedding Photography Business",
+      "category": "Creative Services",
+      "audience": "Potential customers of a wedding photography business",
+      "notes": "Create a practical starter kit for Wedding Photography Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-pet-sitting",
+    "title": "Pet Sitting Business",
+    "templateTitle": "Pet Sitting Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Pet Sitting Business, featuring dog leash, stainless bowl and feeding and visit log.",
+    "imagePath": "business-kits/business-pet-sitting.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Pet Sitting Business",
+      "category": "Home & Local Services",
+      "audience": "Potential customers of a pet sitting business",
+      "notes": "Create a practical starter kit for Pet Sitting Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-dog-grooming",
+    "title": "Dog Grooming Business",
+    "templateTitle": "Dog Grooming Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Dog Grooming Business, featuring grooming shears, slicker brush, dog shampoo and coat-care intake form.",
+    "imagePath": "business-kits/business-dog-grooming.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Dog Grooming Business",
+      "category": "Home & Local Services",
+      "audience": "Potential customers of a dog grooming business",
+      "notes": "Create a practical starter kit for Dog Grooming Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-mobile-car-wash",
+    "title": "Mobile Car Wash Business",
+    "templateTitle": "Mobile Car Wash Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Mobile Car Wash Business, featuring wash mitt, portable hose reel, foam sprayer, wet bodywork and mobile service menu.",
+    "imagePath": "business-kits/business-mobile-car-wash.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Mobile Car Wash Business",
+      "category": "Home & Local Services",
+      "audience": "Potential customers of a mobile car wash business",
+      "notes": "Create a practical starter kit for Mobile Car Wash Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-auto-detailing",
+    "title": "Auto Detailing Business",
+    "templateTitle": "Auto Detailing Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Auto Detailing Business, featuring orbital polisher, paint swatches, detailing brushes and package pricing sheet.",
+    "imagePath": "business-kits/business-auto-detailing.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Auto Detailing Business",
+      "category": "Home & Local Services",
+      "audience": "Potential customers of a auto detailing business",
+      "notes": "Create a practical starter kit for Auto Detailing Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-digital-marketing",
+    "title": "Digital Marketing Agency",
+    "templateTitle": "Digital Marketing Agency",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Digital Marketing Agency, featuring campaign brief, printed funnel diagrams, media calendar and agency proposal.",
+    "imagePath": "business-kits/business-digital-marketing.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Digital Marketing Agency",
+      "category": "Online Business",
+      "audience": "Potential customers of a digital marketing agency",
+      "notes": "Create a practical starter kit for Digital Marketing Agency. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-social-media-management",
+    "title": "Social Media Management Agency",
+    "templateTitle": "Social Media Management Agency",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Social Media Management Agency, featuring content calendar, phone showing original post previews and social strategy folio.",
+    "imagePath": "business-kits/business-social-media-management.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Social Media Management Agency",
+      "category": "Online Business",
+      "audience": "Potential customers of a social media management agency",
+      "notes": "Create a practical starter kit for Social Media Management Agency. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-website-design",
+    "title": "Website Design Agency",
+    "templateTitle": "Website Design Agency",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Website Design Agency, featuring responsive site wireframes, laptop with original portfolio layout and project scope binder.",
+    "imagePath": "business-kits/business-website-design.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Website Design Agency",
+      "category": "Online Business",
+      "audience": "Potential customers of a website design agency",
+      "notes": "Create a practical starter kit for Website Design Agency. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-graphic-design",
+    "title": "Graphic Design Agency",
+    "templateTitle": "Graphic Design Agency",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Graphic Design Agency, featuring color fan deck, typography proof, logo sketches and creative brief.",
+    "imagePath": "business-kits/business-graphic-design.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Graphic Design Agency",
+      "category": "Creative Services",
+      "audience": "Potential customers of a graphic design agency",
+      "notes": "Create a practical starter kit for Graphic Design Agency. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-seo-consulting",
+    "title": "SEO Consulting Business",
+    "templateTitle": "SEO Consulting Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for SEO Consulting Business, featuring keyword map, laptop with site architecture, search audit and recommendation report.",
+    "imagePath": "business-kits/business-seo-consulting.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "SEO Consulting Business",
+      "category": "Online Business",
+      "audience": "Potential customers of a seo consulting business",
+      "notes": "Create a practical starter kit for SEO Consulting Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-freelance-writing",
+    "title": "Freelance Writing Business",
+    "templateTitle": "Freelance Writing Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Freelance Writing Business, featuring editorial manuscript, annotated style guide, pen and freelance services sheet.",
+    "imagePath": "business-kits/business-freelance-writing.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Freelance Writing Business",
+      "category": "Professional Services",
+      "audience": "Potential customers of a freelance writing business",
+      "notes": "Create a practical starter kit for Freelance Writing Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-food-truck",
+    "title": "Food Truck Business",
+    "templateTitle": "Food Truck Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Food Truck Business, featuring food truck countertop, takeaway boxes, order tickets and illustrated menu board.",
+    "imagePath": "business-kits/business-food-truck.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Food Truck Business",
+      "category": "Food & Beverage",
+      "audience": "Potential customers of a food truck business",
+      "notes": "Create a practical starter kit for Food Truck Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-coffee-shop",
+    "title": "Coffee Shop Business",
+    "templateTitle": "Coffee Shop Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Coffee Shop Business, featuring espresso, ceramic cup, coffee beans, menu booklet and label samples.",
+    "imagePath": "business-kits/business-coffee-shop.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Coffee Shop Business",
+      "category": "Food & Beverage",
+      "audience": "Potential customers of a coffee shop business",
+      "notes": "Create a practical starter kit for Coffee Shop Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-restaurant",
+    "title": "Restaurant Business",
+    "templateTitle": "Restaurant Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Restaurant Business, featuring folded napkin, minimalist table setting, menu folio and booking sheet.",
+    "imagePath": "business-kits/business-restaurant.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Restaurant Business",
+      "category": "Food & Beverage",
+      "audience": "Potential customers of a restaurant business",
+      "notes": "Create a practical starter kit for Restaurant Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-handmade-jewelry",
+    "title": "Handmade Jewelry Business",
+    "templateTitle": "Handmade Jewelry Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Handmade Jewelry Business, featuring jeweler pliers, finished earrings, velvet case and boutique order card.",
+    "imagePath": "business-kits/business-handmade-jewelry.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Handmade Jewelry Business",
+      "category": "Retail",
+      "audience": "Potential customers of a handmade jewelry business",
+      "notes": "Create a practical starter kit for Handmade Jewelry Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-beauty-salon",
+    "title": "Beauty Salon Business",
+    "templateTitle": "Beauty Salon Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Beauty Salon Business, featuring salon shears, cape fabric, styling brush and service booklet.",
+    "imagePath": "business-kits/business-beauty-salon.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Beauty Salon Business",
+      "category": "Retail",
+      "audience": "Potential customers of a beauty salon business",
+      "notes": "Create a practical starter kit for Beauty Salon Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-handyman-services",
+    "title": "Handyman Services Business",
+    "templateTitle": "Handyman Services Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Handyman Services Business, featuring tool bag, measuring tape, adjustable wrench and repair work order.",
+    "imagePath": "business-kits/business-handyman-services.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Handyman Services Business",
+      "category": "Home & Local Services",
+      "audience": "Potential customers of a handyman services business",
+      "notes": "Create a practical starter kit for Handyman Services Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-interior-design",
+    "title": "Interior Design Business",
+    "templateTitle": "Interior Design Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Interior Design Business, featuring stone, fabric and wood samples, floor plan and furnishing schedule.",
+    "imagePath": "business-kits/business-interior-design.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Interior Design Business",
+      "category": "Creative Services",
+      "audience": "Potential customers of a interior design business",
+      "notes": "Create a practical starter kit for Interior Design Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-property-management",
+    "title": "Property Management Business",
+    "templateTitle": "Property Management Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Property Management Business, featuring maintenance log, tenant folder, keys and property inspection sheet.",
+    "imagePath": "business-kits/business-property-management.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Property Management Business",
+      "category": "Professional Services",
+      "audience": "Potential customers of a property management business",
+      "notes": "Create a practical starter kit for Property Management Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-travel-planning",
+    "title": "Travel Planning Business",
+    "templateTitle": "Travel Planning Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Travel Planning Business, featuring passport sleeve, rail map, itinerary cards and printed travel proposal.",
+    "imagePath": "business-kits/business-travel-planning.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Travel Planning Business",
+      "category": "Professional Services",
+      "audience": "Potential customers of a travel planning business",
+      "notes": "Create a practical starter kit for Travel Planning Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-language-coaching",
+    "title": "Language Coaching Business",
+    "templateTitle": "Language Coaching Business",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Language Coaching Business, featuring vocabulary flashcards, pronunciation notes, workbook and lesson schedule.",
+    "imagePath": "business-kits/business-language-coaching.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Language Coaching Business",
+      "category": "Education",
+      "audience": "Potential customers of a language coaching business",
+      "notes": "Create a practical starter kit for Language Coaching Business. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-business-consulting",
+    "title": "Business Consulting Agency",
+    "templateTitle": "Business Consulting Agency",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Business Consulting Agency, featuring strategy workshop folder, process charts, consultation agenda and client report.",
+    "imagePath": "business-kits/business-business-consulting.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Business Consulting Agency",
+      "category": "Professional Services",
+      "audience": "Potential customers of a business consulting agency",
+      "notes": "Create a practical starter kit for Business Consulting Agency. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "business-digital-product-store",
+    "title": "Digital Product Store",
+    "templateTitle": "Digital Product Store",
+    "categories": [
+      "Business Kits"
+    ],
+    "category": "business-kits",
+    "subcategory": "business-kits",
+    "productType": "Business Starter Kit",
+    "description": "Business Starter Kit cover for Digital Product Store, featuring tablet with original storefront tiles, download cards and digital bundle boxes.",
+    "imagePath": "business-kits/business-digital-product-store.webp",
+    "route": "/business-kit-creator",
+    "prefill": {
+      "businessType": "Digital Product Store",
+      "category": "Online Business",
+      "audience": "Potential customers of a digital product store",
+      "notes": "Create a practical starter kit for Digital Product Store. Include realistic startup requirements, target customers, pricing assumptions and a marketing plan. Adapt local requirements to the selected country."
+    },
+    "warning": ""
+  },
+  {
+    "id": "ebook-ultimate-freelancing-guide",
+    "title": "Ultimate Freelancing Guide",
+    "templateTitle": "Ultimate Freelancing Guide",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "ebooks",
+    "productType": "Ebook",
+    "description": "Ebook cover for Ultimate Freelancing Guide, featuring freelance proposal cover, laptop bag and independent client workflow graphics.",
+    "imagePath": "digital-products/ebooks/ebook-ultimate-freelancing-guide.webp",
+    "route": "/product-studio/create/ebook",
+    "prefill": {
+      "title": "Ultimate Freelancing Guide",
+      "niche": "Ultimate Freelancing Guide",
+      "audience": "People interested in ultimate freelancing guide",
+      "problem": "Need clear, practical resources for ultimate freelancing guide.",
+      "outcome": "Use a structured ebook for ultimate freelancing guide. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "ebook-healthy-lifestyle-handbook",
+    "title": "Healthy Lifestyle Handbook",
+    "templateTitle": "Healthy Lifestyle Handbook",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "ebooks",
+    "productType": "Ebook",
+    "description": "Ebook cover for Healthy Lifestyle Handbook, featuring water glass, produce, workout notes and a muted coral wellness ebook.",
+    "imagePath": "digital-products/ebooks/ebook-healthy-lifestyle-handbook.webp",
+    "route": "/product-studio/create/ebook",
+    "prefill": {
+      "title": "Healthy Lifestyle Handbook",
+      "niche": "Healthy Lifestyle Handbook",
+      "audience": "People interested in healthy lifestyle handbook",
+      "problem": "Need clear, practical resources for healthy lifestyle handbook.",
+      "outcome": "Use a structured ebook for healthy lifestyle handbook. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "ebook-remote-work-mastery",
+    "title": "Remote Work Mastery",
+    "templateTitle": "Remote Work Mastery",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "ebooks",
+    "productType": "Ebook",
+    "description": "Ebook cover for Remote Work Mastery, featuring laptop by a home-office window, desk notes and a remote work ebook.",
+    "imagePath": "digital-products/ebooks/ebook-remote-work-mastery.webp",
+    "route": "/product-studio/create/ebook",
+    "prefill": {
+      "title": "Remote Work Mastery",
+      "niche": "Remote Work Mastery",
+      "audience": "People interested in remote work mastery",
+      "problem": "Need clear, practical resources for remote work mastery.",
+      "outcome": "Use a structured ebook for remote work mastery. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "guide-start-your-online-business",
+    "title": "Start Your Online Business",
+    "templateTitle": "Start Your Online Business",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "guides",
+    "productType": "Guide",
+    "description": "Guide cover for Start Your Online Business, featuring domain checklist, laptop storefront sketch and a soft cream launch manual.",
+    "imagePath": "digital-products/guides/guide-start-your-online-business.webp",
+    "route": "/product-studio/create/guide",
+    "prefill": {
+      "title": "Start Your Online Business",
+      "niche": "Start Your Online Business",
+      "audience": "People interested in start your online business",
+      "problem": "Need clear, practical resources for start your online business.",
+      "outcome": "Use a structured guide for start your online business. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "guide-personal-branding",
+    "title": "Personal Branding Guide",
+    "templateTitle": "Personal Branding Guide",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "guides",
+    "productType": "Guide",
+    "description": "Guide cover for Personal Branding Guide, featuring moodboard, sample personal monogram, statement card and branding guide.",
+    "imagePath": "digital-products/guides/guide-personal-branding.webp",
+    "route": "/product-studio/create/guide",
+    "prefill": {
+      "title": "Personal Branding Guide",
+      "niche": "Personal Branding Guide",
+      "audience": "People interested in personal branding guide",
+      "problem": "Need clear, practical resources for personal branding guide.",
+      "outcome": "Use a structured guide for personal branding guide. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "workbook-personal-growth",
+    "title": "Personal Growth Workbook",
+    "templateTitle": "Personal Growth Workbook",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "workbooks",
+    "productType": "Workbook",
+    "description": "Workbook cover for Personal Growth Workbook, featuring hands-free open guided journaling pages with botanical tabs and a sage cover.",
+    "imagePath": "digital-products/workbooks/workbook-personal-growth.webp",
+    "route": "/product-studio/create/workbook",
+    "prefill": {
+      "title": "Personal Growth Workbook",
+      "niche": "Personal Growth Workbook",
+      "audience": "People interested in personal growth workbook",
+      "problem": "Need clear, practical resources for personal growth workbook.",
+      "outcome": "Use a structured workbook for personal growth workbook. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "workbook-business-strategy",
+    "title": "Business Strategy Workbook",
+    "templateTitle": "Business Strategy Workbook",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "workbooks",
+    "productType": "Workbook",
+    "description": "Workbook cover for Business Strategy Workbook, featuring spiral workbook open to business framework matrices and a forest-green cover.",
+    "imagePath": "digital-products/workbooks/workbook-business-strategy.webp",
+    "route": "/product-studio/create/workbook",
+    "prefill": {
+      "title": "Business Strategy Workbook",
+      "niche": "Business Strategy Workbook",
+      "audience": "People interested in business strategy workbook",
+      "problem": "Need clear, practical resources for business strategy workbook.",
+      "outcome": "Use a structured workbook for business strategy workbook. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "planner-90-day-business",
+    "title": "90-Day Business Planner",
+    "templateTitle": "90-Day Business Planner",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Planner cover for 90-Day Business Planner, featuring quarterly milestone foldout, brass clip and a purple executive planner.",
+    "imagePath": "digital-products/planners/planner-90-day-business.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "90-Day Business Planner",
+      "niche": "90-Day Business Planner",
+      "audience": "People interested in 90-day business planner",
+      "problem": "Need clear, practical resources for 90-day business planner.",
+      "outcome": "Use a structured planner for 90-day business planner. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "planner-daily-productivity",
+    "title": "Daily Productivity Planner",
+    "templateTitle": "Daily Productivity Planner",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Planner cover for Daily Productivity Planner, featuring hourly grid, coffee cup and a coral wire-bound daily planner.",
+    "imagePath": "digital-products/planners/planner-daily-productivity.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "Daily Productivity Planner",
+      "niche": "Daily Productivity Planner",
+      "audience": "People interested in daily productivity planner",
+      "problem": "Need clear, practical resources for daily productivity planner.",
+      "outcome": "Use a structured planner for daily productivity planner. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "planner-weekly-meal",
+    "title": "Weekly Meal Planner",
+    "templateTitle": "Weekly Meal Planner",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Planner cover for Weekly Meal Planner, featuring grocery list, weekly meal grids, lemon and an olive planner.",
+    "imagePath": "digital-products/planners/planner-weekly-meal.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "Weekly Meal Planner",
+      "niche": "Weekly Meal Planner",
+      "audience": "People interested in weekly meal planner",
+      "problem": "Need clear, practical resources for weekly meal planner.",
+      "outcome": "Use a structured planner for weekly meal planner. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "planner-travel",
+    "title": "Travel Planner",
+    "templateTitle": "Travel Planner",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Planner cover for Travel Planner, featuring map slips, tickets and a petrol-blue itinerary planner.",
+    "imagePath": "digital-products/planners/planner-travel.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "Travel Planner",
+      "niche": "Travel Planner",
+      "audience": "People interested in travel planner",
+      "problem": "Need clear, practical resources for travel planner.",
+      "outcome": "Use a structured planner for travel planner. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "planner-social-media-content",
+    "title": "Social Media Content Planner",
+    "templateTitle": "Social Media Content Planner",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Planner cover for Social Media Content Planner, featuring post thumbnails, monthly grid and a sunflower yellow content planner.",
+    "imagePath": "digital-products/planners/planner-social-media-content.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "Social Media Content Planner",
+      "niche": "Social Media Content Planner",
+      "audience": "People interested in social media content planner",
+      "problem": "Need clear, practical resources for social media content planner.",
+      "outcome": "Use a structured planner for social media content planner. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "planner-student-study",
+    "title": "Student Study Planner",
+    "templateTitle": "Student Study Planner",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Planner cover for Student Study Planner, featuring colored tabs, pencil and a periwinkle school study planner.",
+    "imagePath": "digital-products/planners/planner-student-study.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "Student Study Planner",
+      "niche": "Student Study Planner",
+      "audience": "People interested in student study planner",
+      "problem": "Need clear, practical resources for student study planner.",
+      "outcome": "Use a structured planner for student study planner. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "checklist-small-business-launch",
+    "title": "Small Business Launch Checklist",
+    "templateTitle": "Small Business Launch Checklist",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "checklists",
+    "productType": "Checklist",
+    "description": "Checklist cover for Small Business Launch Checklist, featuring folded kickoff checklist, registration folder and simple timeline slips.",
+    "imagePath": "digital-products/checklists/checklist-small-business-launch.webp",
+    "route": "/product-studio/create/checklists",
+    "prefill": {
+      "title": "Small Business Launch Checklist",
+      "niche": "Small Business Launch Checklist",
+      "audience": "People interested in small business launch checklist",
+      "problem": "Need clear, practical resources for small business launch checklist.",
+      "outcome": "Use a structured checklist for small business launch checklist. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "checklist-wedding-preparation",
+    "title": "Wedding Preparation Checklist",
+    "templateTitle": "Wedding Preparation Checklist",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "checklists",
+    "productType": "Checklist",
+    "description": "Checklist cover for Wedding Preparation Checklist, featuring task checklist, invitation proofs and lilac ribbon on stone table.",
+    "imagePath": "digital-products/checklists/checklist-wedding-preparation.webp",
+    "route": "/product-studio/create/checklists",
+    "prefill": {
+      "title": "Wedding Preparation Checklist",
+      "niche": "Wedding Preparation Checklist",
+      "audience": "People interested in wedding preparation checklist",
+      "problem": "Need clear, practical resources for wedding preparation checklist.",
+      "outcome": "Use a structured checklist for wedding preparation checklist. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "spreadsheet-monthly-budget-tracker",
+    "title": "Monthly Budget Tracker",
+    "templateTitle": "Monthly Budget Tracker",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "spreadsheets",
+    "productType": "Spreadsheet",
+    "description": "Spreadsheet cover for Monthly Budget Tracker, featuring printed preview with monthly budget grid, clean rows and paired muted charts.",
+    "imagePath": "digital-products/spreadsheets/spreadsheet-monthly-budget-tracker.webp",
+    "route": "/product-studio/create/spreadsheets",
+    "prefill": {
+      "title": "Monthly Budget Tracker",
+      "niche": "Monthly Budget Tracker",
+      "audience": "People interested in monthly budget tracker",
+      "problem": "Need clear, practical resources for monthly budget tracker.",
+      "outcome": "Use a structured spreadsheet for monthly budget tracker. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "spreadsheet-investment-portfolio-tracker",
+    "title": "Investment Portfolio Tracker",
+    "templateTitle": "Investment Portfolio Tracker",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "spreadsheets",
+    "productType": "Spreadsheet",
+    "description": "Spreadsheet cover for Investment Portfolio Tracker, featuring printed preview with abstract asset allocation chart and unlabeled neutral portfolio table.",
+    "imagePath": "digital-products/spreadsheets/spreadsheet-investment-portfolio-tracker.webp",
+    "route": "/product-studio/create/spreadsheets",
+    "prefill": {
+      "title": "Investment Portfolio Tracker",
+      "niche": "Investment Portfolio Tracker",
+      "audience": "People interested in investment portfolio tracker",
+      "problem": "Need clear, practical resources for investment portfolio tracker.",
+      "outcome": "Use a structured spreadsheet for investment portfolio tracker. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "spreadsheet-freelance-income-tracker",
+    "title": "Freelance Income Tracker",
+    "templateTitle": "Freelance Income Tracker",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "spreadsheets",
+    "productType": "Spreadsheet",
+    "description": "Spreadsheet cover for Freelance Income Tracker, featuring invoice stack and printed preview with freelance payment tracking grid.",
+    "imagePath": "digital-products/spreadsheets/spreadsheet-freelance-income-tracker.webp",
+    "route": "/product-studio/create/spreadsheets",
+    "prefill": {
+      "title": "Freelance Income Tracker",
+      "niche": "Freelance Income Tracker",
+      "audience": "People interested in freelance income tracker",
+      "problem": "Need clear, practical resources for freelance income tracker.",
+      "outcome": "Use a structured spreadsheet for freelance income tracker. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "spreadsheet-marketing-campaign-tracker",
+    "title": "Marketing Campaign Tracker",
+    "templateTitle": "Marketing Campaign Tracker",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "spreadsheets",
+    "productType": "Spreadsheet",
+    "description": "Spreadsheet cover for Marketing Campaign Tracker, featuring campaign summary, muted grouped bars and channel tracking spreadsheet.",
+    "imagePath": "digital-products/spreadsheets/spreadsheet-marketing-campaign-tracker.webp",
+    "route": "/product-studio/create/spreadsheets",
+    "prefill": {
+      "title": "Marketing Campaign Tracker",
+      "niche": "Marketing Campaign Tracker",
+      "audience": "People interested in marketing campaign tracker",
+      "problem": "Need clear, practical resources for marketing campaign tracker.",
+      "outcome": "Use a structured spreadsheet for marketing campaign tracker. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "spreadsheet-customer-management-tracker",
+    "title": "Customer Management Tracker",
+    "templateTitle": "Customer Management Tracker",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "spreadsheets",
+    "productType": "Spreadsheet",
+    "description": "Spreadsheet cover for Customer Management Tracker, featuring client record grid, contact index tabs and a dark-framed printed preview.",
+    "imagePath": "digital-products/spreadsheets/spreadsheet-customer-management-tracker.webp",
+    "route": "/product-studio/create/spreadsheets",
+    "prefill": {
+      "title": "Customer Management Tracker",
+      "niche": "Customer Management Tracker",
+      "audience": "People interested in customer management tracker",
+      "problem": "Need clear, practical resources for customer management tracker.",
+      "outcome": "Use a structured spreadsheet for customer management tracker. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "template-client-onboarding",
+    "title": "Client Onboarding Template",
+    "templateTitle": "Client Onboarding Template",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "templates",
+    "productType": "Document Template",
+    "description": "Document Template cover for Client Onboarding Template, featuring intake questionnaire, welcome cover and editable client information page.",
+    "imagePath": "digital-products/templates/template-client-onboarding.webp",
+    "route": "/product-studio/create/templates",
+    "prefill": {
+      "title": "Client Onboarding Template",
+      "niche": "Client Onboarding Template",
+      "audience": "People interested in client onboarding template",
+      "problem": "Need clear, practical resources for client onboarding template.",
+      "outcome": "Use a structured document template for client onboarding template. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "template-content-calendar",
+    "title": "Content Calendar Template",
+    "templateTitle": "Content Calendar Template",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "templates",
+    "productType": "Document Template",
+    "description": "Document Template cover for Content Calendar Template, featuring overhead content calendar grid and styled scheduling inserts.",
+    "imagePath": "digital-products/templates/template-content-calendar.webp",
+    "route": "/product-studio/create/templates",
+    "prefill": {
+      "title": "Content Calendar Template",
+      "niche": "Content Calendar Template",
+      "audience": "People interested in content calendar template",
+      "problem": "Need clear, practical resources for content calendar template.",
+      "outcome": "Use a structured document template for content calendar template. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "prompt-100-ai-marketing",
+    "title": "100 AI Marketing Prompts",
+    "templateTitle": "100 AI Marketing Prompts",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "prompt-packs",
+    "productType": "Prompt Pack",
+    "description": "Prompt Pack cover for 100 AI Marketing Prompts, featuring large set of bound marketing prompt cards with organized colored tabs.",
+    "imagePath": "digital-products/prompt-packs/prompt-100-ai-marketing.webp",
+    "route": "/product-studio/create/prompt-packs",
+    "prefill": {
+      "title": "100 AI Marketing Prompts",
+      "niche": "100 AI Marketing Prompts",
+      "audience": "People interested in 100 ai marketing prompts",
+      "problem": "Need clear, practical resources for 100 ai marketing prompts.",
+      "outcome": "Use a structured prompt pack for 100 ai marketing prompts. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "prompt-ai-product-research",
+    "title": "AI Product Research Prompts",
+    "templateTitle": "AI Product Research Prompts",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "prompt-packs",
+    "productType": "Prompt Pack",
+    "description": "Prompt Pack cover for AI Product Research Prompts, featuring sample product, affinity notes and cyan research prompt cards.",
+    "imagePath": "digital-products/prompt-packs/prompt-ai-product-research.webp",
+    "route": "/product-studio/create/prompt-packs",
+    "prefill": {
+      "title": "AI Product Research Prompts",
+      "niche": "AI Product Research Prompts",
+      "audience": "People interested in ai product research prompts",
+      "problem": "Need clear, practical resources for ai product research prompts.",
+      "outcome": "Use a structured prompt pack for ai product research prompts. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "prompt-ai-image-creation",
+    "title": "AI Image Creation Prompts",
+    "templateTitle": "AI Image Creation Prompts",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "prompt-packs",
+    "productType": "Prompt Pack",
+    "description": "Prompt Pack cover for AI Image Creation Prompts, featuring photographic test prints, a light meter and a purple array of image prompt cards.",
+    "imagePath": "digital-products/prompt-packs/prompt-ai-image-creation.webp",
+    "route": "/product-studio/create/prompt-packs",
+    "prefill": {
+      "title": "AI Image Creation Prompts",
+      "niche": "AI Image Creation Prompts",
+      "audience": "People interested in ai image creation prompts",
+      "problem": "Need clear, practical resources for ai image creation prompts.",
+      "outcome": "Use a structured prompt pack for ai image creation prompts. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "prompt-ai-freelancing",
+    "title": "AI Freelancing Prompts",
+    "templateTitle": "AI Freelancing Prompts",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "prompt-packs",
+    "productType": "Prompt Pack",
+    "description": "Prompt Pack cover for AI Freelancing Prompts, featuring proposal draft cards and a leatherbound freelance prompt booklet.",
+    "imagePath": "digital-products/prompt-packs/prompt-ai-freelancing.webp",
+    "route": "/product-studio/create/prompt-packs",
+    "prefill": {
+      "title": "AI Freelancing Prompts",
+      "niche": "AI Freelancing Prompts",
+      "audience": "People interested in ai freelancing prompts",
+      "problem": "Need clear, practical resources for ai freelancing prompts.",
+      "outcome": "Use a structured prompt pack for ai freelancing prompts. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "prompt-ai-productivity",
+    "title": "AI Productivity Prompts",
+    "templateTitle": "AI Productivity Prompts",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "prompt-packs",
+    "productType": "Prompt Pack",
+    "description": "Prompt Pack cover for AI Productivity Prompts, featuring routine design cards, desk timer and cream productivity prompt set.",
+    "imagePath": "digital-products/prompt-packs/prompt-ai-productivity.webp",
+    "route": "/product-studio/create/prompt-packs",
+    "prefill": {
+      "title": "AI Productivity Prompts",
+      "niche": "AI Productivity Prompts",
+      "audience": "People interested in ai productivity prompts",
+      "problem": "Need clear, practical resources for ai productivity prompts.",
+      "outcome": "Use a structured prompt pack for ai productivity prompts. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "course-digital-marketing-masterclass",
+    "title": "Digital Marketing Masterclass",
+    "templateTitle": "Digital Marketing Masterclass",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "mini-courses",
+    "productType": "Mini Course",
+    "description": "Mini Course cover for Digital Marketing Masterclass, featuring bound marketing lesson material, funnel workbook and printed chapter dividers.",
+    "imagePath": "digital-products/mini-courses/course-digital-marketing-masterclass.webp",
+    "route": "/product-studio/create/mini-courses",
+    "prefill": {
+      "title": "Digital Marketing Masterclass",
+      "niche": "Digital Marketing Masterclass",
+      "audience": "People interested in digital marketing masterclass",
+      "problem": "Need clear, practical resources for digital marketing masterclass.",
+      "outcome": "Use a structured mini course for digital marketing masterclass. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "course-content-writing-masterclass",
+    "title": "Content Writing Masterclass",
+    "templateTitle": "Content Writing Masterclass",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "mini-courses",
+    "productType": "Mini Course",
+    "description": "Mini Course cover for Content Writing Masterclass, featuring annotated draft, writing exercises and cream module covers.",
+    "imagePath": "digital-products/mini-courses/course-content-writing-masterclass.webp",
+    "route": "/product-studio/create/mini-courses",
+    "prefill": {
+      "title": "Content Writing Masterclass",
+      "niche": "Content Writing Masterclass",
+      "audience": "People interested in content writing masterclass",
+      "problem": "Need clear, practical resources for content writing masterclass.",
+      "outcome": "Use a structured mini course for content writing masterclass. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "course-ecommerce-fundamentals",
+    "title": "Ecommerce Fundamentals",
+    "templateTitle": "Ecommerce Fundamentals",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "mini-courses",
+    "productType": "Mini Course",
+    "description": "Mini Course cover for Ecommerce Fundamentals, featuring shop fulfillment exercise, sample packaging and coursework sheets.",
+    "imagePath": "digital-products/mini-courses/course-ecommerce-fundamentals.webp",
+    "route": "/product-studio/create/mini-courses",
+    "prefill": {
+      "title": "Ecommerce Fundamentals",
+      "niche": "Ecommerce Fundamentals",
+      "audience": "People interested in ecommerce fundamentals",
+      "problem": "Need clear, practical resources for ecommerce fundamentals.",
+      "outcome": "Use a structured mini course for ecommerce fundamentals. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "course-personal-branding-masterclass",
+    "title": "Personal Branding Masterclass",
+    "templateTitle": "Personal Branding Masterclass",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "mini-courses",
+    "productType": "Mini Course",
+    "description": "Mini Course cover for Personal Branding Masterclass, featuring positioning exercises, headshot layout proofs and salmon course binder.",
+    "imagePath": "digital-products/mini-courses/course-personal-branding-masterclass.webp",
+    "route": "/product-studio/create/mini-courses",
+    "prefill": {
+      "title": "Personal Branding Masterclass",
+      "niche": "Personal Branding Masterclass",
+      "audience": "People interested in personal branding masterclass",
+      "problem": "Need clear, practical resources for personal branding masterclass.",
+      "outcome": "Use a structured mini course for personal branding masterclass. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "course-digital-product-creation",
+    "title": "Digital Product Creation Course",
+    "templateTitle": "Digital Product Creation Course",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "mini-courses",
+    "productType": "Mini Course",
+    "description": "Mini Course cover for Digital Product Creation Course, featuring download packaging worksheet, module outlines and digital product course notes.",
+    "imagePath": "digital-products/mini-courses/course-digital-product-creation.webp",
+    "route": "/product-studio/create/mini-courses",
+    "prefill": {
+      "title": "Digital Product Creation Course",
+      "niche": "Digital Product Creation Course",
+      "audience": "People interested in digital product creation course",
+      "problem": "Need clear, practical resources for digital product creation course.",
+      "outcome": "Use a structured mini course for digital product creation course. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "challenge-30-day-productivity",
+    "title": "30-Day Productivity Challenge",
+    "templateTitle": "30-Day Productivity Challenge",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "challenges",
+    "productType": "Challenge",
+    "description": "Challenge cover for 30-Day Productivity Challenge, featuring thirty-day efficiency tracker, desk clock and habit cards.",
+    "imagePath": "digital-products/challenges/challenge-30-day-productivity.webp",
+    "route": "/product-studio/create/challenges",
+    "prefill": {
+      "title": "30-Day Productivity Challenge",
+      "niche": "30-Day Productivity Challenge",
+      "audience": "People interested in 30-day productivity challenge",
+      "problem": "Need clear, practical resources for 30-day productivity challenge.",
+      "outcome": "Use a structured challenge for 30-day productivity challenge. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "challenge-30-day-reading",
+    "title": "30-Day Reading Challenge",
+    "templateTitle": "30-Day Reading Challenge",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "challenges",
+    "productType": "Challenge",
+    "description": "Challenge cover for 30-Day Reading Challenge, featuring open reading journal, brass bookmark and thirty-day reading tracker.",
+    "imagePath": "digital-products/challenges/challenge-30-day-reading.webp",
+    "route": "/product-studio/create/challenges",
+    "prefill": {
+      "title": "30-Day Reading Challenge",
+      "niche": "30-Day Reading Challenge",
+      "audience": "People interested in 30-day reading challenge",
+      "problem": "Need clear, practical resources for 30-day reading challenge.",
+      "outcome": "Use a structured challenge for 30-day reading challenge. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "challenge-21-day-healthy-habits",
+    "title": "21-Day Healthy Habits Challenge",
+    "templateTitle": "21-Day Healthy Habits Challenge",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "challenges",
+    "productType": "Challenge",
+    "description": "Challenge cover for 21-Day Healthy Habits Challenge, featuring water glass, healthy meal cards and a habit calendar.",
+    "imagePath": "digital-products/challenges/challenge-21-day-healthy-habits.webp",
+    "route": "/product-studio/create/challenges",
+    "prefill": {
+      "title": "21-Day Healthy Habits Challenge",
+      "niche": "21-Day Healthy Habits Challenge",
+      "audience": "People interested in 21-day healthy habits challenge",
+      "problem": "Need clear, practical resources for 21-day healthy habits challenge.",
+      "outcome": "Use a structured challenge for 21-day healthy habits challenge. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "challenge-30-day-decluttering",
+    "title": "30-Day Decluttering Challenge",
+    "templateTitle": "30-Day Decluttering Challenge",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "challenges",
+    "productType": "Challenge",
+    "description": "Challenge cover for 30-Day Decluttering Challenge, featuring donation tags, sorting basket and a 30-day declutter map.",
+    "imagePath": "digital-products/challenges/challenge-30-day-decluttering.webp",
+    "route": "/product-studio/create/challenges",
+    "prefill": {
+      "title": "30-Day Decluttering Challenge",
+      "niche": "30-Day Decluttering Challenge",
+      "audience": "People interested in 30-day decluttering challenge",
+      "problem": "Need clear, practical resources for 30-day decluttering challenge.",
+      "outcome": "Use a structured challenge for 30-day decluttering challenge. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "challenge-14-day-personal-branding",
+    "title": "14-Day Personal Branding Challenge",
+    "templateTitle": "14-Day Personal Branding Challenge",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "challenges",
+    "productType": "Challenge",
+    "description": "Challenge cover for 14-Day Personal Branding Challenge, featuring fourteen personal branding exercises, moodboard and task cards.",
+    "imagePath": "digital-products/challenges/challenge-14-day-personal-branding.webp",
+    "route": "/product-studio/create/challenges",
+    "prefill": {
+      "title": "14-Day Personal Branding Challenge",
+      "niche": "14-Day Personal Branding Challenge",
+      "audience": "People interested in 14-day personal branding challenge",
+      "problem": "Need clear, practical resources for 14-day personal branding challenge.",
+      "outcome": "Use a structured challenge for 14-day personal branding challenge. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "worksheet-goal-setting",
+    "title": "Goal Setting Worksheet",
+    "templateTitle": "Goal Setting Worksheet",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "worksheets",
+    "productType": "Worksheet",
+    "description": "Worksheet cover for Goal Setting Worksheet, featuring fillable goal map, milestone boxes and brush pen on grey stone.",
+    "imagePath": "digital-products/worksheets/worksheet-goal-setting.webp",
+    "route": "/product-studio/create/worksheets",
+    "prefill": {
+      "title": "Goal Setting Worksheet",
+      "niche": "Goal Setting Worksheet",
+      "audience": "People interested in goal setting worksheet",
+      "problem": "Need clear, practical resources for goal setting worksheet.",
+      "outcome": "Use a structured worksheet for goal setting worksheet. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "worksheet-swot-analysis",
+    "title": "SWOT Analysis Worksheet",
+    "templateTitle": "SWOT Analysis Worksheet",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "worksheets",
+    "productType": "Worksheet",
+    "description": "Worksheet cover for SWOT Analysis Worksheet, featuring printed four-quadrant SWOT worksheet on an ochre folder.",
+    "imagePath": "digital-products/worksheets/worksheet-swot-analysis.webp",
+    "route": "/product-studio/create/worksheets",
+    "prefill": {
+      "title": "SWOT Analysis Worksheet",
+      "niche": "SWOT Analysis Worksheet",
+      "audience": "People interested in swot analysis worksheet",
+      "problem": "Need clear, practical resources for swot analysis worksheet.",
+      "outcome": "Use a structured worksheet for swot analysis worksheet. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "worksheet-student-learning",
+    "title": "Student Learning Worksheet",
+    "templateTitle": "Student Learning Worksheet",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "worksheets",
+    "productType": "Worksheet",
+    "description": "Worksheet cover for Student Learning Worksheet, featuring lesson summary sheet with blank practice fields and pastel pencils.",
+    "imagePath": "digital-products/worksheets/worksheet-student-learning.webp",
+    "route": "/product-studio/create/worksheets",
+    "prefill": {
+      "title": "Student Learning Worksheet",
+      "niche": "Student Learning Worksheet",
+      "audience": "People interested in student learning worksheet",
+      "problem": "Need clear, practical resources for student learning worksheet.",
+      "outcome": "Use a structured worksheet for student learning worksheet. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "worksheet-brand-positioning",
+    "title": "Brand Positioning Worksheet",
+    "templateTitle": "Brand Positioning Worksheet",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "worksheets",
+    "productType": "Worksheet",
+    "description": "Worksheet cover for Brand Positioning Worksheet, featuring positioning worksheet, blank voice scale and a lilac sample swatch.",
+    "imagePath": "digital-products/worksheets/worksheet-brand-positioning.webp",
+    "route": "/product-studio/create/worksheets",
+    "prefill": {
+      "title": "Brand Positioning Worksheet",
+      "niche": "Brand Positioning Worksheet",
+      "audience": "People interested in brand positioning worksheet",
+      "problem": "Need clear, practical resources for brand positioning worksheet.",
+      "outcome": "Use a structured worksheet for brand positioning worksheet. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "worksheet-content-brainstorming",
+    "title": "Content Brainstorming Worksheet",
+    "templateTitle": "Content Brainstorming Worksheet",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "worksheets",
+    "productType": "Worksheet",
+    "description": "Worksheet cover for Content Brainstorming Worksheet, featuring brainstorm cluster worksheet, colorful idea slips and marker.",
+    "imagePath": "digital-products/worksheets/worksheet-content-brainstorming.webp",
+    "route": "/product-studio/create/worksheets",
+    "prefill": {
+      "title": "Content Brainstorming Worksheet",
+      "niche": "Content Brainstorming Worksheet",
+      "audience": "People interested in content brainstorming worksheet",
+      "problem": "Need clear, practical resources for content brainstorming worksheet.",
+      "outcome": "Use a structured worksheet for content brainstorming worksheet. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "worksheet-career-planning",
+    "title": "Career Planning Worksheet",
+    "templateTitle": "Career Planning Worksheet",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "worksheets",
+    "productType": "Worksheet",
+    "description": "Worksheet cover for Career Planning Worksheet, featuring career mapping worksheet with transferable skills and next action boxes.",
+    "imagePath": "digital-products/worksheets/worksheet-career-planning.webp",
+    "route": "/product-studio/create/worksheets",
+    "prefill": {
+      "title": "Career Planning Worksheet",
+      "niche": "Career Planning Worksheet",
+      "audience": "People interested in career planning worksheet",
+      "problem": "Need clear, practical resources for career planning worksheet.",
+      "outcome": "Use a structured worksheet for career planning worksheet. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "branding-modern-technology-logo",
+    "title": "Modern Technology Logo",
+    "templateTitle": "Modern Technology Logo",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "logos",
+    "productType": "Logo Template",
+    "description": "Logo Template cover for Modern Technology Logo, featuring aluminum plaque with an original angular circuit monogram laser-etched into it.",
+    "imagePath": "branding/logos/branding-modern-technology-logo.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "AI Logo Studio",
+      "prompt": "Create a professional Modern Technology Logo. Logo Template cover for Modern Technology Logo, featuring aluminum plaque with an original angular circuit monogram laser-etched into it. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-luxury-fashion-logo",
+    "title": "Luxury Fashion Logo",
+    "templateTitle": "Luxury Fashion Logo",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "logos",
+    "productType": "Logo Template",
+    "description": "Logo Template cover for Luxury Fashion Logo, featuring sharply rendered haute couture monogram on a black garment tag with gold foil.",
+    "imagePath": "branding/logos/branding-luxury-fashion-logo.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "AI Logo Studio",
+      "prompt": "Create a professional Luxury Fashion Logo. Logo Template cover for Luxury Fashion Logo, featuring sharply rendered haute couture monogram on a black garment tag with gold foil. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-minimalist-business-logo",
+    "title": "Minimalist Business Logo",
+    "templateTitle": "Minimalist Business Logo",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "logos",
+    "productType": "Logo Template",
+    "description": "Logo Template cover for Minimalist Business Logo, featuring minimal geometric original emblem blind-debossed on bone cardstock.",
+    "imagePath": "branding/logos/branding-minimalist-business-logo.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "AI Logo Studio",
+      "prompt": "Create a professional Minimalist Business Logo. Logo Template cover for Minimalist Business Logo, featuring minimal geometric original emblem blind-debossed on bone cardstock. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-restaurant-logo",
+    "title": "Restaurant Logo",
+    "templateTitle": "Restaurant Logo",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "logos",
+    "productType": "Logo Template",
+    "description": "Logo Template cover for Restaurant Logo, featuring original bistro emblem on menu paper and rustic storefront signage mockup.",
+    "imagePath": "branding/logos/branding-restaurant-logo.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "AI Logo Studio",
+      "prompt": "Create a professional Restaurant Logo. Logo Template cover for Restaurant Logo, featuring original bistro emblem on menu paper and rustic storefront signage mockup. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-beauty-brand-logo",
+    "title": "Beauty Brand Logo",
+    "templateTitle": "Beauty Brand Logo",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "logos",
+    "productType": "Logo Template",
+    "description": "Logo Template cover for Beauty Brand Logo, featuring floral beauty monogram gold-stamped on a dusty rose compact carton.",
+    "imagePath": "branding/logos/branding-beauty-brand-logo.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "AI Logo Studio",
+      "prompt": "Create a professional Beauty Brand Logo. Logo Template cover for Beauty Brand Logo, featuring floral beauty monogram gold-stamped on a dusty rose compact carton. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-real-estate-logo",
+    "title": "Real Estate Logo",
+    "templateTitle": "Real Estate Logo",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "logos",
+    "productType": "Logo Template",
+    "description": "Logo Template cover for Real Estate Logo, featuring original architectural line emblem embossed on a property folio with a brass key.",
+    "imagePath": "branding/logos/branding-real-estate-logo.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "AI Logo Studio",
+      "prompt": "Create a professional Real Estate Logo. Logo Template cover for Real Estate Logo, featuring original architectural line emblem embossed on a property folio with a brass key. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-photography-logo",
+    "title": "Photography Logo",
+    "templateTitle": "Photography Logo",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "logos",
+    "productType": "Logo Template",
+    "description": "Logo Template cover for Photography Logo, featuring molded shutter-inspired emblem on a camera strap tag and print folio.",
+    "imagePath": "branding/logos/branding-photography-logo.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "AI Logo Studio",
+      "prompt": "Create a professional Photography Logo. Logo Template cover for Photography Logo, featuring molded shutter-inspired emblem on a camera strap tag and print folio. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-cleaning-service-logo",
+    "title": "Cleaning Service Logo",
+    "templateTitle": "Cleaning Service Logo",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "logos",
+    "productType": "Logo Template",
+    "description": "Logo Template cover for Cleaning Service Logo, featuring original clean sparkling droplet mark on a spray bottle label and branded cloth.",
+    "imagePath": "branding/logos/branding-cleaning-service-logo.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "AI Logo Studio",
+      "prompt": "Create a professional Cleaning Service Logo. Logo Template cover for Cleaning Service Logo, featuring original clean sparkling droplet mark on a spray bottle label and branded cloth. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-creative-agency-logo",
+    "title": "Creative Agency Logo",
+    "templateTitle": "Creative Agency Logo",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "logos",
+    "productType": "Logo Template",
+    "description": "Logo Template cover for Creative Agency Logo, featuring kinetic original abstract emblem printed across an agency letterpress sample.",
+    "imagePath": "branding/logos/branding-creative-agency-logo.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "AI Logo Studio",
+      "prompt": "Create a professional Creative Agency Logo. Logo Template cover for Creative Agency Logo, featuring kinetic original abstract emblem printed across an agency letterpress sample. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-corporate-business-card",
+    "title": "Corporate Business Card",
+    "templateTitle": "Corporate Business Card",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "business-cards",
+    "productType": "Business Card Template",
+    "description": "Business Card Template cover for Corporate Business Card, featuring layered navy corporate cards on stone, showing both faces and clean grid.",
+    "imagePath": "branding/business-cards/branding-corporate-business-card.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Corporate Business Card. Business Card Template cover for Corporate Business Card, featuring layered navy corporate cards on stone, showing both faces and clean grid. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-luxury-black-and-gold-business-card",
+    "title": "Luxury Black and Gold Business Card",
+    "templateTitle": "Luxury Black and Gold Business Card",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "business-cards",
+    "productType": "Business Card Template",
+    "description": "Business Card Template cover for Luxury Black and Gold Business Card, featuring two black cotton business cards with metallic gold debossing against dark marble.",
+    "imagePath": "branding/business-cards/branding-luxury-black-and-gold-business-card.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Luxury Black and Gold Business Card. Business Card Template cover for Luxury Black and Gold Business Card, featuring two black cotton business cards with metallic gold debossing against dark marble. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-minimalist-business-card",
+    "title": "Minimalist Business Card",
+    "templateTitle": "Minimalist Business Card",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "business-cards",
+    "productType": "Business Card Template",
+    "description": "Business Card Template cover for Minimalist Business Card, featuring simple letterpress cards on off-white paper and a clean concrete block.",
+    "imagePath": "branding/business-cards/branding-minimalist-business-card.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Minimalist Business Card. Business Card Template cover for Minimalist Business Card, featuring simple letterpress cards on off-white paper and a clean concrete block. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-photographer-business-card",
+    "title": "Photographer Business Card",
+    "templateTitle": "Photographer Business Card",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "business-cards",
+    "productType": "Business Card Template",
+    "description": "Business Card Template cover for Photographer Business Card, featuring black-and-white print-backed cards next to a compact camera lens.",
+    "imagePath": "branding/business-cards/branding-photographer-business-card.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Photographer Business Card. Business Card Template cover for Photographer Business Card, featuring black-and-white print-backed cards next to a compact camera lens. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-beauty-salon-business-card",
+    "title": "Beauty Salon Business Card",
+    "templateTitle": "Beauty Salon Business Card",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "business-cards",
+    "productType": "Business Card Template",
+    "description": "Business Card Template cover for Beauty Salon Business Card, featuring beauty cards with a blush finish and rounded corners on terrazzo.",
+    "imagePath": "branding/business-cards/branding-beauty-salon-business-card.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Beauty Salon Business Card. Business Card Template cover for Beauty Salon Business Card, featuring beauty cards with a blush finish and rounded corners on terrazzo. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-fitness-trainer-business-card",
+    "title": "Fitness Trainer Business Card",
+    "templateTitle": "Fitness Trainer Business Card",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "business-cards",
+    "productType": "Business Card Template",
+    "description": "Business Card Template cover for Fitness Trainer Business Card, featuring sporty punchy green card designs next to athletic grip fabric.",
+    "imagePath": "branding/business-cards/branding-fitness-trainer-business-card.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Fitness Trainer Business Card. Business Card Template cover for Fitness Trainer Business Card, featuring sporty punchy green card designs next to athletic grip fabric. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-consultant-business-card",
+    "title": "Consultant Business Card",
+    "templateTitle": "Consultant Business Card",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "business-cards",
+    "productType": "Business Card Template",
+    "description": "Business Card Template cover for Consultant Business Card, featuring executive linen cards alongside a neat fountain pen and reading glasses.",
+    "imagePath": "branding/business-cards/branding-consultant-business-card.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Consultant Business Card. Business Card Template cover for Consultant Business Card, featuring executive linen cards alongside a neat fountain pen and reading glasses. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-creative-designer-business-card",
+    "title": "Creative Designer Business Card",
+    "templateTitle": "Creative Designer Business Card",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "business-cards",
+    "productType": "Business Card Template",
+    "description": "Business Card Template cover for Creative Designer Business Card, featuring energetic designer cards with abstract orange-purple artwork and printing scraps.",
+    "imagePath": "branding/business-cards/branding-creative-designer-business-card.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Creative Designer Business Card. Business Card Template cover for Creative Designer Business Card, featuring energetic designer cards with abstract orange-purple artwork and printing scraps. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-modern-technology-business-card",
+    "title": "Modern Technology Business Card",
+    "templateTitle": "Modern Technology Business Card",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "business-cards",
+    "productType": "Business Card Template",
+    "description": "Business Card Template cover for Modern Technology Business Card, featuring edge-painted blue tech cards with a restrained geometric pattern on aluminum.",
+    "imagePath": "branding/business-cards/branding-modern-technology-business-card.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Modern Technology Business Card. Business Card Template cover for Modern Technology Business Card, featuring edge-painted blue tech cards with a restrained geometric pattern on aluminum. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-luxury-cosmetics-brand-identity",
+    "title": "Luxury Cosmetics Brand Identity",
+    "templateTitle": "Luxury Cosmetics Brand Identity",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "brand-identity",
+    "productType": "Brand Identity Template",
+    "description": "Brand Identity Template cover for Luxury Cosmetics Brand Identity, featuring cohesive violet and ivory cartons, bottle labels, embossed logo card and silk.",
+    "imagePath": "branding/brand-identity/branding-luxury-cosmetics-brand-identity.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Brand Identity Kit",
+      "prompt": "Create a professional Luxury Cosmetics Brand Identity. Brand Identity Template cover for Luxury Cosmetics Brand Identity, featuring cohesive violet and ivory cartons, bottle labels, embossed logo card and silk. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-modern-startup-brand-identity",
+    "title": "Modern Startup Brand Identity",
+    "templateTitle": "Modern Startup Brand Identity",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "brand-identity",
+    "productType": "Brand Identity Template",
+    "description": "Brand Identity Template cover for Modern Startup Brand Identity, featuring startup identity samples with original emblem, paper swatches and landing page on phone.",
+    "imagePath": "branding/brand-identity/branding-modern-startup-brand-identity.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Brand Identity Kit",
+      "prompt": "Create a professional Modern Startup Brand Identity. Brand Identity Template cover for Modern Startup Brand Identity, featuring startup identity samples with original emblem, paper swatches and landing page on phone. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-coffee-shop-brand-identity",
+    "title": "Coffee Shop Brand Identity",
+    "templateTitle": "Coffee Shop Brand Identity",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "brand-identity",
+    "productType": "Brand Identity Template",
+    "description": "Brand Identity Template cover for Coffee Shop Brand Identity, featuring coffee bags, takeaway cups, menu, swatch cards and café emblem together.",
+    "imagePath": "branding/brand-identity/branding-coffee-shop-brand-identity.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Brand Identity Kit",
+      "prompt": "Create a professional Coffee Shop Brand Identity. Brand Identity Template cover for Coffee Shop Brand Identity, featuring coffee bags, takeaway cups, menu, swatch cards and café emblem together. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-fitness-studio-brand-identity",
+    "title": "Fitness Studio Brand Identity",
+    "templateTitle": "Fitness Studio Brand Identity",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "brand-identity",
+    "productType": "Brand Identity Template",
+    "description": "Brand Identity Template cover for Fitness Studio Brand Identity, featuring brandmark on towel, membership card, water bottle and fitness studio signage sample.",
+    "imagePath": "branding/brand-identity/branding-fitness-studio-brand-identity.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Brand Identity Kit",
+      "prompt": "Create a professional Fitness Studio Brand Identity. Brand Identity Template cover for Fitness Studio Brand Identity, featuring brandmark on towel, membership card, water bottle and fitness studio signage sample. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-boutique-fashion-brand-identity",
+    "title": "Boutique Fashion Brand Identity",
+    "templateTitle": "Boutique Fashion Brand Identity",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "brand-identity",
+    "productType": "Brand Identity Template",
+    "description": "Brand Identity Template cover for Boutique Fashion Brand Identity, featuring garment bags, woven tags, folded tissue and boutique fashion mark.",
+    "imagePath": "branding/brand-identity/branding-boutique-fashion-brand-identity.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Brand Identity Kit",
+      "prompt": "Create a professional Boutique Fashion Brand Identity. Brand Identity Template cover for Boutique Fashion Brand Identity, featuring garment bags, woven tags, folded tissue and boutique fashion mark. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-restaurant-brand-identity",
+    "title": "Restaurant Brand Identity",
+    "templateTitle": "Restaurant Brand Identity",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "brand-identity",
+    "productType": "Brand Identity Template",
+    "description": "Brand Identity Template cover for Restaurant Brand Identity, featuring coordinated cover menus, takeaway boxes, placemat and branded restaurant stationery.",
+    "imagePath": "branding/brand-identity/branding-restaurant-brand-identity.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Brand Identity Kit",
+      "prompt": "Create a professional Restaurant Brand Identity. Brand Identity Template cover for Restaurant Brand Identity, featuring coordinated cover menus, takeaway boxes, placemat and branded restaurant stationery. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-real-estate-brand-identity",
+    "title": "Real Estate Brand Identity",
+    "templateTitle": "Real Estate Brand Identity",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "brand-identity",
+    "productType": "Brand Identity Template",
+    "description": "Brand Identity Template cover for Real Estate Brand Identity, featuring brochure, property sign mockup, folder and real estate identity package.",
+    "imagePath": "branding/brand-identity/branding-real-estate-brand-identity.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Brand Identity Kit",
+      "prompt": "Create a professional Real Estate Brand Identity. Brand Identity Template cover for Real Estate Brand Identity, featuring brochure, property sign mockup, folder and real estate identity package. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-professional-consulting-brand-identity",
+    "title": "Professional Consulting Brand Identity",
+    "templateTitle": "Professional Consulting Brand Identity",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "brand-identity",
+    "productType": "Brand Identity Template",
+    "description": "Brand Identity Template cover for Professional Consulting Brand Identity, featuring quiet blue identity presentation board with binder, business cards and letterhead.",
+    "imagePath": "branding/brand-identity/branding-professional-consulting-brand-identity.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Brand Identity Kit",
+      "prompt": "Create a professional Professional Consulting Brand Identity. Brand Identity Template cover for Professional Consulting Brand Identity, featuring quiet blue identity presentation board with binder, business cards and letterhead. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-corporate-letterhead",
+    "title": "Corporate Letterhead",
+    "templateTitle": "Corporate Letterhead",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "stationery",
+    "productType": "Business Stationery Template",
+    "description": "Business Stationery Template cover for Corporate Letterhead, featuring blue header letterhead, envelope and brass pen on an executive desk.",
+    "imagePath": "branding/stationery/branding-corporate-letterhead.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Corporate Letterhead. Business Stationery Template cover for Corporate Letterhead, featuring blue header letterhead, envelope and brass pen on an executive desk. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-minimalist-letterhead",
+    "title": "Minimalist Letterhead",
+    "templateTitle": "Minimalist Letterhead",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "stationery",
+    "productType": "Business Stationery Template",
+    "description": "Business Stationery Template cover for Minimalist Letterhead, featuring plain bone-white letterhead with generous margins and compact corner monogram.",
+    "imagePath": "branding/stationery/branding-minimalist-letterhead.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Minimalist Letterhead. Business Stationery Template cover for Minimalist Letterhead, featuring plain bone-white letterhead with generous margins and compact corner monogram. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-luxury-letterhead",
+    "title": "Luxury Letterhead",
+    "templateTitle": "Luxury Letterhead",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "stationery",
+    "productType": "Business Stationery Template",
+    "description": "Business Stationery Template cover for Luxury Letterhead, featuring premium dark letterhead folio, warm foil emblem and pen on velvet.",
+    "imagePath": "branding/stationery/branding-luxury-letterhead.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Luxury Letterhead. Business Stationery Template cover for Luxury Letterhead, featuring premium dark letterhead folio, warm foil emblem and pen on velvet. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-corporate-presentation-folder",
+    "title": "Corporate Presentation Folder",
+    "templateTitle": "Corporate Presentation Folder",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "stationery",
+    "productType": "Business Stationery Template",
+    "description": "Business Stationery Template cover for Corporate Presentation Folder, featuring blue matte presentation folder slightly open, holding letterhead and cards.",
+    "imagePath": "branding/stationery/branding-corporate-presentation-folder.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Corporate Presentation Folder. Business Stationery Template cover for Corporate Presentation Folder, featuring blue matte presentation folder slightly open, holding letterhead and cards. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-thank-you-card",
+    "title": "Thank You Card",
+    "templateTitle": "Thank You Card",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "stationery",
+    "productType": "Business Stationery Template",
+    "description": "Business Stationery Template cover for Thank You Card, featuring ink-stamped thank-you card, envelope and lavender ribbon on a retail counter.",
+    "imagePath": "branding/stationery/branding-thank-you-card.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Thank You Card. Business Stationery Template cover for Thank You Card, featuring ink-stamped thank-you card, envelope and lavender ribbon on a retail counter. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "branding-branded-document-cover",
+    "title": "Branded Document Cover",
+    "templateTitle": "Branded Document Cover",
+    "categories": [
+      "Branding"
+    ],
+    "category": "branding",
+    "subcategory": "stationery",
+    "productType": "Business Stationery Template",
+    "description": "Business Stationery Template cover for Branded Document Cover, featuring upright branded document cover, neat color blocks and a stack of printed report pages.",
+    "imagePath": "branding/stationery/branding-branded-document-cover.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Business Stationery",
+      "prompt": "Create a professional Branded Document Cover. Business Stationery Template cover for Branded Document Cover, featuring upright branded document cover, neat color blocks and a stack of printed report pages. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-instagram-product-promotion",
+    "title": "Instagram Product Promotion",
+    "templateTitle": "Instagram Product Promotion",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "social-media",
+    "productType": "Social Media Template",
+    "description": "Social Media Template cover for Instagram Product Promotion, featuring square product ad on smartphone with ceramics and lavender surface.",
+    "imagePath": "marketing/social-media/marketing-instagram-product-promotion.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Social Media Kit",
+      "prompt": "Create a professional Instagram Product Promotion. Social Media Template cover for Instagram Product Promotion, featuring square product ad on smartphone with ceramics and lavender surface. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-instagram-business-announcement",
+    "title": "Instagram Business Announcement",
+    "templateTitle": "Instagram Business Announcement",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "social-media",
+    "productType": "Social Media Template",
+    "description": "Social Media Template cover for Instagram Business Announcement, featuring square business announcement graphic on tablet near launch stationery.",
+    "imagePath": "marketing/social-media/marketing-instagram-business-announcement.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Social Media Kit",
+      "prompt": "Create a professional Instagram Business Announcement. Social Media Template cover for Instagram Business Announcement, featuring square business announcement graphic on tablet near launch stationery. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-facebook-business-promotion",
+    "title": "Facebook Business Promotion",
+    "templateTitle": "Facebook Business Promotion",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "social-media",
+    "productType": "Social Media Template",
+    "description": "Social Media Template cover for Facebook Business Promotion, featuring wide Facebook promotional layout visible on laptop with lifestyle merchandise.",
+    "imagePath": "marketing/social-media/marketing-facebook-business-promotion.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Social Media Kit",
+      "prompt": "Create a professional Facebook Business Promotion. Social Media Template cover for Facebook Business Promotion, featuring wide Facebook promotional layout visible on laptop with lifestyle merchandise. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-instagram-educational-carousel",
+    "title": "Instagram Educational Carousel",
+    "templateTitle": "Instagram Educational Carousel",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "social-media",
+    "productType": "Social Media Template",
+    "description": "Social Media Template cover for Instagram Educational Carousel, featuring overlapping educational carousel cards in a phone screen and two coordinated printed slides.",
+    "imagePath": "marketing/social-media/marketing-instagram-educational-carousel.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Social Media Kit",
+      "prompt": "Create a professional Instagram Educational Carousel. Social Media Template cover for Instagram Educational Carousel, featuring overlapping educational carousel cards in a phone screen and two coordinated printed slides. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-customer-testimonial-post",
+    "title": "Customer Testimonial Post",
+    "templateTitle": "Customer Testimonial Post",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "social-media",
+    "productType": "Social Media Template",
+    "description": "Social Media Template cover for Customer Testimonial Post, featuring original testimonial layout on a phone with empty quote placeholders and no rating or endorsements.",
+    "imagePath": "marketing/social-media/marketing-customer-testimonial-post.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Social Media Kit",
+      "prompt": "Create a professional Customer Testimonial Post. Social Media Template cover for Customer Testimonial Post, featuring original testimonial layout on a phone with empty quote placeholders and no rating or endorsements. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-new-arrival-announcement",
+    "title": "New Arrival Announcement",
+    "templateTitle": "New Arrival Announcement",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "social-media",
+    "productType": "Social Media Template",
+    "description": "Social Media Template cover for New Arrival Announcement, featuring clothing rack corner, new-arrival announcement phone and coordinating fashion cards.",
+    "imagePath": "marketing/social-media/marketing-new-arrival-announcement.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Social Media Kit",
+      "prompt": "Create a professional New Arrival Announcement. Social Media Template cover for New Arrival Announcement, featuring clothing rack corner, new-arrival announcement phone and coordinating fashion cards. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-social-media-giveaway",
+    "title": "Social Media Giveaway",
+    "templateTitle": "Social Media Giveaway",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "social-media",
+    "productType": "Social Media Template",
+    "description": "Social Media Template cover for Social Media Giveaway, featuring giveaway graphic on a matte phone screen with gift box art and no fake endorsements.",
+    "imagePath": "marketing/social-media/marketing-social-media-giveaway.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Social Media Kit",
+      "prompt": "Create a professional Social Media Giveaway. Social Media Template cover for Social Media Giveaway, featuring giveaway graphic on a matte phone screen with gift box art and no fake endorsements. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-motivational-business-post",
+    "title": "Motivational Business Post",
+    "templateTitle": "Motivational Business Post",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "social-media",
+    "productType": "Social Media Template",
+    "description": "Social Media Template cover for Motivational Business Post, featuring designed business motivation social post featuring abstract skyline and minimal neutral headline.",
+    "imagePath": "marketing/social-media/marketing-motivational-business-post.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Social Media Kit",
+      "prompt": "Create a professional Motivational Business Post. Social Media Template cover for Motivational Business Post, featuring designed business motivation social post featuring abstract skyline and minimal neutral headline. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-cleaning-service-flyer",
+    "title": "Cleaning Service Flyer",
+    "templateTitle": "Cleaning Service Flyer",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "flyers",
+    "productType": "Flyer Template",
+    "description": "Flyer Template cover for Cleaning Service Flyer, featuring cleaning-service flyer upright near a cloth and neatly staged kitchen supplies.",
+    "imagePath": "marketing/flyers/marketing-cleaning-service-flyer.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Cleaning Service Flyer. Flyer Template cover for Cleaning Service Flyer, featuring cleaning-service flyer upright near a cloth and neatly staged kitchen supplies. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-restaurant-promotion-flyer",
+    "title": "Restaurant Promotion Flyer",
+    "templateTitle": "Restaurant Promotion Flyer",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "flyers",
+    "productType": "Flyer Template",
+    "description": "Flyer Template cover for Restaurant Promotion Flyer, featuring food promotion flyer with original pasta photography beside a restaurant place setting.",
+    "imagePath": "marketing/flyers/marketing-restaurant-promotion-flyer.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Restaurant Promotion Flyer. Flyer Template cover for Restaurant Promotion Flyer, featuring food promotion flyer with original pasta photography beside a restaurant place setting. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-real-estate-flyer",
+    "title": "Real Estate Flyer",
+    "templateTitle": "Real Estate Flyer",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "flyers",
+    "productType": "Flyer Template",
+    "description": "Flyer Template cover for Real Estate Flyer, featuring property marketing flyer, coastal house photo and slate blue title strip.",
+    "imagePath": "marketing/flyers/marketing-real-estate-flyer.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Real Estate Flyer. Flyer Template cover for Real Estate Flyer, featuring property marketing flyer, coastal house photo and slate blue title strip. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-event-promotion-flyer",
+    "title": "Event Promotion Flyer",
+    "templateTitle": "Event Promotion Flyer",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "flyers",
+    "productType": "Flyer Template",
+    "description": "Flyer Template cover for Event Promotion Flyer, featuring venue event flyer with warm evening photograph and original bold hierarchy.",
+    "imagePath": "marketing/flyers/marketing-event-promotion-flyer.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Event Promotion Flyer. Flyer Template cover for Event Promotion Flyer, featuring venue event flyer with warm evening photograph and original bold hierarchy. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-digital-agency-flyer",
+    "title": "Digital Agency Flyer",
+    "templateTitle": "Digital Agency Flyer",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "flyers",
+    "productType": "Flyer Template",
+    "description": "Flyer Template cover for Digital Agency Flyer, featuring digital agency flyer with disciplined grid, bold color bands and abstract artwork.",
+    "imagePath": "marketing/flyers/marketing-digital-agency-flyer.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Digital Agency Flyer. Flyer Template cover for Digital Agency Flyer, featuring digital agency flyer with disciplined grid, bold color bands and abstract artwork. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-travel-agency-flyer",
+    "title": "Travel Agency Flyer",
+    "templateTitle": "Travel Agency Flyer",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "flyers",
+    "productType": "Flyer Template",
+    "description": "Flyer Template cover for Travel Agency Flyer, featuring travel service flyer with realistic mountain destination image next to passport cover.",
+    "imagePath": "marketing/flyers/marketing-travel-agency-flyer.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Travel Agency Flyer. Flyer Template cover for Travel Agency Flyer, featuring travel service flyer with realistic mountain destination image next to passport cover. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-home-improvement-flyer",
+    "title": "Home Improvement Flyer",
+    "templateTitle": "Home Improvement Flyer",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "flyers",
+    "productType": "Flyer Template",
+    "description": "Flyer Template cover for Home Improvement Flyer, featuring home renovation flyer featuring a carefully staged finished interior and wood swatch.",
+    "imagePath": "marketing/flyers/marketing-home-improvement-flyer.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Home Improvement Flyer. Flyer Template cover for Home Improvement Flyer, featuring home renovation flyer featuring a carefully staged finished interior and wood swatch. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-grand-opening-poster",
+    "title": "Grand Opening Poster",
+    "templateTitle": "Grand Opening Poster",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "posters",
+    "productType": "Poster Template",
+    "description": "Poster Template cover for Grand Opening Poster, featuring glossy launch poster on a café storefront easel with balloons blurred in background.",
+    "imagePath": "marketing/posters/marketing-grand-opening-poster.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Grand Opening Poster. Poster Template cover for Grand Opening Poster, featuring glossy launch poster on a café storefront easel with balloons blurred in background. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-flash-sale-poster",
+    "title": "Flash Sale Poster",
+    "templateTitle": "Flash Sale Poster",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "posters",
+    "productType": "Poster Template",
+    "description": "Poster Template cover for Flash Sale Poster, featuring high-contrast flash sale poster beside a coral display with no numeric claim.",
+    "imagePath": "marketing/posters/marketing-flash-sale-poster.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Flash Sale Poster. Poster Template cover for Flash Sale Poster, featuring high-contrast flash sale poster beside a coral display with no numeric claim. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-new-product-launch-poster",
+    "title": "New Product Launch Poster",
+    "templateTitle": "New Product Launch Poster",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "posters",
+    "productType": "Poster Template",
+    "description": "Poster Template cover for New Product Launch Poster, featuring new product reveal poster with an unbranded device silhouette and spotlight gradients.",
+    "imagePath": "marketing/posters/marketing-new-product-launch-poster.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional New Product Launch Poster. Poster Template cover for New Product Launch Poster, featuring new product reveal poster with an unbranded device silhouette and spotlight gradients. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-christmas-promotion-poster",
+    "title": "Christmas Promotion Poster",
+    "templateTitle": "Christmas Promotion Poster",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "posters",
+    "productType": "Poster Template",
+    "description": "Poster Template cover for Christmas Promotion Poster, featuring winter greenery and candlelight around the edges of a festive red printed poster.",
+    "imagePath": "marketing/posters/marketing-christmas-promotion-poster.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Christmas Promotion Poster. Poster Template cover for Christmas Promotion Poster, featuring winter greenery and candlelight around the edges of a festive red printed poster. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-new-year-promotion-poster",
+    "title": "New Year Promotion Poster",
+    "templateTitle": "New Year Promotion Poster",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "posters",
+    "productType": "Poster Template",
+    "description": "Poster Template cover for New Year Promotion Poster, featuring glittering gold midnight theme on a navy New Year poster on an easel.",
+    "imagePath": "marketing/posters/marketing-new-year-promotion-poster.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional New Year Promotion Poster. Poster Template cover for New Year Promotion Poster, featuring glittering gold midnight theme on a navy New Year poster on an easel. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-limited-time-offer-poster",
+    "title": "Limited-Time Offer Poster",
+    "templateTitle": "Limited-Time Offer Poster",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "posters",
+    "productType": "Poster Template",
+    "description": "Poster Template cover for Limited-Time Offer Poster, featuring store window poster using dramatic type hierarchy and lavender paper, no discount figures.",
+    "imagePath": "marketing/posters/marketing-limited-time-offer-poster.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Limited-Time Offer Poster. Poster Template cover for Limited-Time Offer Poster, featuring store window poster using dramatic type hierarchy and lavender paper, no discount figures. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-business-growth-poster",
+    "title": "Business Growth Poster",
+    "templateTitle": "Business Growth Poster",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "posters",
+    "productType": "Poster Template",
+    "description": "Poster Template cover for Business Growth Poster, featuring business growth event poster with abstract upward architectural lines and no metrics.",
+    "imagePath": "marketing/posters/marketing-business-growth-poster.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Business Growth Poster. Poster Template cover for Business Growth Poster, featuring business growth event poster with abstract upward architectural lines and no metrics. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-webinar-promotion-poster",
+    "title": "Webinar Promotion Poster",
+    "templateTitle": "Webinar Promotion Poster",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "posters",
+    "productType": "Poster Template",
+    "description": "Poster Template cover for Webinar Promotion Poster, featuring webinar announcement poster pinned to a conference wall, with empty schedule fields.",
+    "imagePath": "marketing/posters/marketing-webinar-promotion-poster.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Webinar Promotion Poster. Poster Template cover for Webinar Promotion Poster, featuring webinar announcement poster pinned to a conference wall, with empty schedule fields. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-corporate-business-brochure",
+    "title": "Corporate Business Brochure",
+    "templateTitle": "Corporate Business Brochure",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "brochures",
+    "productType": "Brochure Template",
+    "description": "Brochure Template cover for Corporate Business Brochure, featuring navy trifold corporate brochure half open on a meeting table with architectural photos.",
+    "imagePath": "marketing/brochures/marketing-corporate-business-brochure.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Corporate Business Brochure. Brochure Template cover for Corporate Business Brochure, featuring navy trifold corporate brochure half open on a meeting table with architectural photos. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-real-estate-property-brochure",
+    "title": "Real Estate Property Brochure",
+    "templateTitle": "Real Estate Property Brochure",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "brochures",
+    "productType": "Brochure Template",
+    "description": "Brochure Template cover for Real Estate Property Brochure, featuring property brochure spread with sunlit residential interiors and feature table.",
+    "imagePath": "marketing/brochures/marketing-real-estate-property-brochure.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Real Estate Property Brochure. Brochure Template cover for Real Estate Property Brochure, featuring property brochure spread with sunlit residential interiors and feature table. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-travel-destination-brochure",
+    "title": "Travel Destination Brochure",
+    "templateTitle": "Travel Destination Brochure",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "brochures",
+    "productType": "Brochure Template",
+    "description": "Brochure Template cover for Travel Destination Brochure, featuring trifold travel brochure rich with realistic coastal destination photography and route map.",
+    "imagePath": "marketing/brochures/marketing-travel-destination-brochure.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Travel Destination Brochure. Brochure Template cover for Travel Destination Brochure, featuring trifold travel brochure rich with realistic coastal destination photography and route map. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-fitness-program-brochure",
+    "title": "Fitness Program Brochure",
+    "templateTitle": "Fitness Program Brochure",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "brochures",
+    "productType": "Brochure Template",
+    "description": "Brochure Template cover for Fitness Program Brochure, featuring folded fitness brochure showing class format and program photography beside exercise gear.",
+    "imagePath": "marketing/brochures/marketing-fitness-program-brochure.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Fitness Program Brochure. Brochure Template cover for Fitness Program Brochure, featuring folded fitness brochure showing class format and program photography beside exercise gear. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-photography-services-brochure",
+    "title": "Photography Services Brochure",
+    "templateTitle": "Photography Services Brochure",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "brochures",
+    "productType": "Brochure Template",
+    "description": "Brochure Template cover for Photography Services Brochure, featuring photography brochure with portfolio spreads and black card inserts.",
+    "imagePath": "marketing/brochures/marketing-photography-services-brochure.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Photography Services Brochure. Brochure Template cover for Photography Services Brochure, featuring photography brochure with portfolio spreads and black card inserts. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-digital-marketing-brochure",
+    "title": "Digital Marketing Brochure",
+    "templateTitle": "Digital Marketing Brochure",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "brochures",
+    "productType": "Brochure Template",
+    "description": "Brochure Template cover for Digital Marketing Brochure, featuring clean marketing brochure with channel plan visuals and a stand-up folded cover.",
+    "imagePath": "marketing/brochures/marketing-digital-marketing-brochure.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Digital Marketing Brochure. Brochure Template cover for Digital Marketing Brochure, featuring clean marketing brochure with channel plan visuals and a stand-up folded cover. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-educational-services-brochure",
+    "title": "Educational Services Brochure",
+    "templateTitle": "Educational Services Brochure",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "brochures",
+    "productType": "Brochure Template",
+    "description": "Brochure Template cover for Educational Services Brochure, featuring school brochure with course cards, library photo and admissions placeholders.",
+    "imagePath": "marketing/brochures/marketing-educational-services-brochure.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Educational Services Brochure. Brochure Template cover for Educational Services Brochure, featuring school brochure with course cards, library photo and admissions placeholders. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-home-services-brochure",
+    "title": "Home Services Brochure",
+    "templateTitle": "Home Services Brochure",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "brochures",
+    "productType": "Brochure Template",
+    "description": "Brochure Template cover for Home Services Brochure, featuring home-service brochure with repair photos and a palette of warm woods and slate.",
+    "imagePath": "marketing/brochures/marketing-home-services-brochure.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Marketing Designs",
+      "prompt": "Create a professional Home Services Brochure. Brochure Template cover for Home Services Brochure, featuring home-service brochure with repair photos and a palette of warm woods and slate. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-ebook-product-mockup",
+    "title": "Ebook Product Mockup",
+    "templateTitle": "Ebook Product Mockup",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "mockups",
+    "productType": "Product Mockup Template",
+    "description": "Product Mockup Template cover for Ebook Product Mockup, featuring hardcover ebook and tablet displaying the same original title artwork on a neutral stand.",
+    "imagePath": "marketing/mockups/marketing-ebook-product-mockup.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Product Covers",
+      "prompt": "Create a professional Ebook Product Mockup. Product Mockup Template cover for Ebook Product Mockup, featuring hardcover ebook and tablet displaying the same original title artwork on a neutral stand. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-workbook-product-mockup",
+    "title": "Workbook Product Mockup",
+    "templateTitle": "Workbook Product Mockup",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "mockups",
+    "productType": "Product Mockup Template",
+    "description": "Product Mockup Template cover for Workbook Product Mockup, featuring wire-bound workbook angled open with pencil and varied activity page layouts.",
+    "imagePath": "marketing/mockups/marketing-workbook-product-mockup.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Product Covers",
+      "prompt": "Create a professional Workbook Product Mockup. Product Mockup Template cover for Workbook Product Mockup, featuring wire-bound workbook angled open with pencil and varied activity page layouts. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-software-product-box-mockup",
+    "title": "Software Product Box Mockup",
+    "templateTitle": "Software Product Box Mockup",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "mockups",
+    "productType": "Product Mockup Template",
+    "description": "Product Mockup Template cover for Software Product Box Mockup, featuring unbranded premium software box beside an original abstract laptop app screen.",
+    "imagePath": "marketing/mockups/marketing-software-product-box-mockup.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Product Covers",
+      "prompt": "Create a professional Software Product Box Mockup. Product Mockup Template cover for Software Product Box Mockup, featuring unbranded premium software box beside an original abstract laptop app screen. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-smartphone-product-mockup",
+    "title": "Smartphone Product Mockup",
+    "templateTitle": "Smartphone Product Mockup",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "mockups",
+    "productType": "Product Mockup Template",
+    "description": "Product Mockup Template cover for Smartphone Product Mockup, featuring upright smartphone mockup on sculptural stone with original app screen.",
+    "imagePath": "marketing/mockups/marketing-smartphone-product-mockup.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Product Covers",
+      "prompt": "Create a professional Smartphone Product Mockup. Product Mockup Template cover for Smartphone Product Mockup, featuring upright smartphone mockup on sculptural stone with original app screen. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-tablet-document-mockup",
+    "title": "Tablet Document Mockup",
+    "templateTitle": "Tablet Document Mockup",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "mockups",
+    "productType": "Product Mockup Template",
+    "description": "Product Mockup Template cover for Tablet Document Mockup, featuring angled tablet displaying a multipage document preview and paper proof.",
+    "imagePath": "marketing/mockups/marketing-tablet-document-mockup.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Product Covers",
+      "prompt": "Create a professional Tablet Document Mockup. Product Mockup Template cover for Tablet Document Mockup, featuring angled tablet displaying a multipage document preview and paper proof. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "marketing-laptop-digital-product-mockup",
+    "title": "Laptop Digital Product Mockup",
+    "templateTitle": "Laptop Digital Product Mockup",
+    "categories": [
+      "Marketing"
+    ],
+    "category": "marketing",
+    "subcategory": "mockups",
+    "productType": "Product Mockup Template",
+    "description": "Product Mockup Template cover for Laptop Digital Product Mockup, featuring open laptop displaying a digital product sales preview on a clean walnut desk.",
+    "imagePath": "marketing/mockups/marketing-laptop-digital-product-mockup.webp",
+    "route": "/ai-design-studio",
+    "prefill": {
+      "designType": "Product Covers",
+      "prompt": "Create a professional Laptop Digital Product Mockup. Product Mockup Template cover for Laptop Digital Product Mockup, featuring open laptop displaying a digital product sales preview on a clean walnut desk. Use clear typography and subject-appropriate colors. Produce a polished flat image, not an editable layered file. Avoid invented claims, contact details and third-party logos.",
+      "aspectRatio": "4:5"
+    },
+    "warning": "Generates a raster image, not a layered or vector design file."
+  },
+  {
+    "id": "extra-freelance-contracts-invoices-pack",
+    "title": "Freelance Contracts Invoices Pack",
+    "templateTitle": "Freelance Contracts Invoices Pack",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "templates",
+    "productType": "Document Template",
+    "description": "Imported preview cover for Freelance Contracts Invoices Pack.",
+    "imagePath": "digital-products/templates/extra-freelance-contracts-invoices-pack.webp",
+    "route": "/product-studio/create/templates",
+    "prefill": {
+      "title": "Freelance Contracts Invoices Pack",
+      "niche": "Freelance Contracts Invoices Pack",
+      "audience": "People interested in freelance contracts invoices pack",
+      "problem": "Need clear, practical resources for freelance contracts invoices pack.",
+      "outcome": "Use a structured document template for freelance contracts invoices pack. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-email-marketing-template-pack",
+    "title": "Email Marketing Template Pack",
+    "templateTitle": "Email Marketing Template Pack",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "templates",
+    "productType": "Document Template",
+    "description": "Imported preview cover for Email Marketing Template Pack.",
+    "imagePath": "digital-products/templates/extra-email-marketing-template-pack.webp",
+    "route": "/product-studio/create/templates",
+    "prefill": {
+      "title": "Email Marketing Template Pack",
+      "niche": "Email Marketing Template Pack",
+      "audience": "People interested in email marketing template pack",
+      "problem": "Need clear, practical resources for email marketing template pack.",
+      "outcome": "Use a structured document template for email marketing template pack. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-business-startup-kit",
+    "title": "Business Startup Kit",
+    "templateTitle": "Business Startup Kit",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "guides",
+    "productType": "Guide",
+    "description": "Imported preview cover for Business Startup Kit.",
+    "imagePath": "digital-products/guides/extra-business-startup-kit.webp",
+    "route": "/product-studio/create/guide",
+    "prefill": {
+      "title": "Business Startup Kit",
+      "niche": "Business Startup Kit",
+      "audience": "People interested in business startup kit",
+      "problem": "Need clear, practical resources for business startup kit.",
+      "outcome": "Use a structured guide for business startup kit. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-canva-social-media-template-bundle",
+    "title": "Canva Social Media Template Bundle",
+    "templateTitle": "Canva Social Media Template Bundle",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "templates",
+    "productType": "Document Template",
+    "description": "Imported preview cover for Canva Social Media Template Bundle.",
+    "imagePath": "digital-products/templates/extra-canva-social-media-template-bundle.webp",
+    "route": "/product-studio/create/templates",
+    "prefill": {
+      "title": "Canva Social Media Template Bundle",
+      "niche": "Canva Social Media Template Bundle",
+      "audience": "People interested in canva social media template bundle",
+      "problem": "Need clear, practical resources for canva social media template bundle.",
+      "outcome": "Use a structured document template for canva social media template bundle. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": "Creates a PDF resource or layout guide, not an editable Canva or Notion file."
+  },
+  {
+    "id": "extra-minimalist-planner-2024",
+    "title": "Minimalist Planner 2024",
+    "templateTitle": "Minimalist Planner 2024",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Imported preview cover for Minimalist Planner 2024.",
+    "imagePath": "digital-products/planners/extra-minimalist-planner-2024.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "Minimalist Planner 2024",
+      "niche": "Minimalist Planner 2024",
+      "audience": "People interested in minimalist planner 2024",
+      "problem": "Need clear, practical resources for minimalist planner 2024.",
+      "outcome": "Use a structured planner for minimalist planner 2024. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-90-day-fitness-meal-plan",
+    "title": "90 Day Fitness Meal Plan",
+    "templateTitle": "90 Day Fitness Meal Plan",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Imported preview cover for 90 Day Fitness Meal Plan.",
+    "imagePath": "digital-products/planners/extra-90-day-fitness-meal-plan.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "90 Day Fitness Meal Plan",
+      "niche": "90 Day Fitness Meal Plan",
+      "audience": "People interested in 90 day fitness meal plan",
+      "problem": "Need clear, practical resources for 90 day fitness meal plan.",
+      "outcome": "Use a structured planner for 90 day fitness meal plan. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-ats-resume-template-bundle",
+    "title": "ATS Resume Template Bundle",
+    "templateTitle": "ATS Resume Template Bundle",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "templates",
+    "productType": "Document Template",
+    "description": "Imported preview cover for ATS Resume Template Bundle.",
+    "imagePath": "digital-products/templates/extra-ats-resume-template-bundle.webp",
+    "route": "/product-studio/create/templates",
+    "prefill": {
+      "title": "ATS Resume Template Bundle",
+      "niche": "ATS Resume Template Bundle",
+      "audience": "People interested in ats resume template bundle",
+      "problem": "Need clear, practical resources for ats resume template bundle.",
+      "outcome": "Use a structured document template for ats resume template bundle. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-healthy-habits",
+    "title": "Healthy Habits",
+    "templateTitle": "Healthy Habits",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "ebooks",
+    "productType": "Ebook",
+    "description": "Imported preview cover for Healthy Habits.",
+    "imagePath": "digital-products/ebooks/extra-healthy-habits.webp",
+    "route": "/product-studio/create/ebook",
+    "prefill": {
+      "title": "Healthy Habits",
+      "niche": "Healthy Habits",
+      "audience": "People interested in healthy habits",
+      "problem": "Need clear, practical resources for healthy habits.",
+      "outcome": "Use a structured ebook for healthy habits. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-weekly-productivity-planner",
+    "title": "Weekly Productivity Planner",
+    "templateTitle": "Weekly Productivity Planner",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Imported preview cover for Weekly Productivity Planner.",
+    "imagePath": "digital-products/planners/extra-weekly-productivity-planner.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "Weekly Productivity Planner",
+      "niche": "Weekly Productivity Planner",
+      "audience": "People interested in weekly productivity planner",
+      "problem": "Need clear, practical resources for weekly productivity planner.",
+      "outcome": "Use a structured planner for weekly productivity planner. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-productivity-planner-2024",
+    "title": "Productivity Planner 2024",
+    "templateTitle": "Productivity Planner 2024",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Imported preview cover for Productivity Planner 2024.",
+    "imagePath": "digital-products/planners/extra-productivity-planner-2024.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "Productivity Planner 2024",
+      "niche": "Productivity Planner 2024",
+      "audience": "People interested in productivity planner 2024",
+      "problem": "Need clear, practical resources for productivity planner 2024.",
+      "outcome": "Use a structured planner for productivity planner 2024. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-small-business-bookkeeping-spreadsheet",
+    "title": "Small Business Bookkeeping Spreadsheet",
+    "templateTitle": "Small Business Bookkeeping Spreadsheet",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "spreadsheets",
+    "productType": "Spreadsheet",
+    "description": "Imported preview cover for Small Business Bookkeeping Spreadsheet.",
+    "imagePath": "digital-products/spreadsheets/extra-small-business-bookkeeping-spreadsheet.webp",
+    "route": "/product-studio/create/spreadsheets",
+    "prefill": {
+      "title": "Small Business Bookkeeping Spreadsheet",
+      "niche": "Small Business Bookkeeping Spreadsheet",
+      "audience": "People interested in small business bookkeeping spreadsheet",
+      "problem": "Need clear, practical resources for small business bookkeeping spreadsheet.",
+      "outcome": "Use a structured spreadsheet for small business bookkeeping spreadsheet. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-work-life-balance-planner",
+    "title": "Work Life Balance Planner",
+    "templateTitle": "Work Life Balance Planner",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Imported preview cover for Work Life Balance Planner.",
+    "imagePath": "digital-products/planners/extra-work-life-balance-planner.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "Work Life Balance Planner",
+      "niche": "Work Life Balance Planner",
+      "audience": "People interested in work life balance planner",
+      "problem": "Need clear, practical resources for work life balance planner.",
+      "outcome": "Use a structured planner for work life balance planner. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-financial-freedom",
+    "title": "Financial Freedom",
+    "templateTitle": "Financial Freedom",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "ebooks",
+    "productType": "Ebook",
+    "description": "Imported preview cover for Financial Freedom.",
+    "imagePath": "digital-products/ebooks/extra-financial-freedom.webp",
+    "route": "/product-studio/create/ebook",
+    "prefill": {
+      "title": "Financial Freedom",
+      "niche": "Financial Freedom",
+      "audience": "People interested in financial freedom",
+      "problem": "Need clear, practical resources for financial freedom.",
+      "outcome": "Use a structured ebook for financial freedom. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-stock-crypto-trading-journal",
+    "title": "Stock Crypto Trading Journal",
+    "templateTitle": "Stock Crypto Trading Journal",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "spreadsheets",
+    "productType": "Spreadsheet",
+    "description": "Imported preview cover for Stock Crypto Trading Journal.",
+    "imagePath": "digital-products/spreadsheets/extra-stock-crypto-trading-journal.webp",
+    "route": "/product-studio/create/spreadsheets",
+    "prefill": {
+      "title": "Stock Crypto Trading Journal",
+      "niche": "Stock Crypto Trading Journal",
+      "audience": "People interested in stock crypto trading journal",
+      "problem": "Need clear, practical resources for stock crypto trading journal.",
+      "outcome": "Use a structured spreadsheet for stock crypto trading journal. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-moody-film-lightroom-presets",
+    "title": "Moody Film Lightroom Presets",
+    "templateTitle": "Moody Film Lightroom Presets",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "external-assets",
+    "productType": "External Asset",
+    "description": "Imported preview cover for Moody Film Lightroom Presets.",
+    "imagePath": "digital-products/external-assets/extra-moody-film-lightroom-presets.webp",
+    "route": null,
+    "prefill": {},
+    "warning": "Preview only: the current studio cannot create this native file format."
+  },
+  {
+    "id": "extra-canva-business-template-kit",
+    "title": "Canva Business Template Kit",
+    "templateTitle": "Canva Business Template Kit",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "templates",
+    "productType": "Document Template",
+    "description": "Imported preview cover for Canva Business Template Kit.",
+    "imagePath": "digital-products/templates/extra-canva-business-template-kit.webp",
+    "route": "/product-studio/create/templates",
+    "prefill": {
+      "title": "Canva Business Template Kit",
+      "niche": "Canva Business Template Kit",
+      "audience": "People interested in canva business template kit",
+      "problem": "Need clear, practical resources for canva business template kit.",
+      "outcome": "Use a structured document template for canva business template kit. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": "Creates a PDF resource or layout guide, not an editable Canva or Notion file."
+  },
+  {
+    "id": "extra-habit-tracker-self-improvement-journal",
+    "title": "Habit Tracker Self Improvement Journal",
+    "templateTitle": "Habit Tracker Self Improvement Journal",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Imported preview cover for Habit Tracker Self Improvement Journal.",
+    "imagePath": "digital-products/planners/extra-habit-tracker-self-improvement-journal.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "Habit Tracker Self Improvement Journal",
+      "niche": "Habit Tracker Self Improvement Journal",
+      "audience": "People interested in habit tracker self improvement journal",
+      "problem": "Need clear, practical resources for habit tracker self improvement journal.",
+      "outcome": "Use a structured planner for habit tracker self improvement journal. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-business-kpi-dashboard",
+    "title": "Business KPI Dashboard",
+    "templateTitle": "Business KPI Dashboard",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "spreadsheets",
+    "productType": "Spreadsheet",
+    "description": "Imported preview cover for Business KPI Dashboard.",
+    "imagePath": "digital-products/spreadsheets/extra-business-kpi-dashboard.webp",
+    "route": "/product-studio/create/spreadsheets",
+    "prefill": {
+      "title": "Business KPI Dashboard",
+      "niche": "Business KPI Dashboard",
+      "audience": "People interested in business kpi dashboard",
+      "problem": "Need clear, practical resources for business kpi dashboard.",
+      "outcome": "Use a structured spreadsheet for business kpi dashboard. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-declutter-your-digital-life",
+    "title": "Declutter Your Digital Life",
+    "templateTitle": "Declutter Your Digital Life",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "guides",
+    "productType": "Guide",
+    "description": "Imported preview cover for Declutter Your Digital Life.",
+    "imagePath": "digital-products/guides/extra-declutter-your-digital-life.webp",
+    "route": "/product-studio/create/guide",
+    "prefill": {
+      "title": "Declutter Your Digital Life",
+      "niche": "Declutter Your Digital Life",
+      "audience": "People interested in declutter your digital life",
+      "problem": "Need clear, practical resources for declutter your digital life.",
+      "outcome": "Use a structured guide for declutter your digital life. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-instagram-growth-template",
+    "title": "Instagram Growth Template",
+    "templateTitle": "Instagram Growth Template",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "templates",
+    "productType": "Document Template",
+    "description": "Imported preview cover for Instagram Growth Template.",
+    "imagePath": "digital-products/templates/extra-instagram-growth-template.webp",
+    "route": "/product-studio/create/templates",
+    "prefill": {
+      "title": "Instagram Growth Template",
+      "niche": "Instagram Growth Template",
+      "audience": "People interested in instagram growth template",
+      "problem": "Need clear, practical resources for instagram growth template.",
+      "outcome": "Use a structured document template for instagram growth template. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-digital-marketing-2024",
+    "title": "Digital Marketing 2024",
+    "templateTitle": "Digital Marketing 2024",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "ebooks",
+    "productType": "Ebook",
+    "description": "Imported preview cover for Digital Marketing 2024.",
+    "imagePath": "digital-products/ebooks/extra-digital-marketing-2024.webp",
+    "route": "/product-studio/create/ebook",
+    "prefill": {
+      "title": "Digital Marketing 2024",
+      "niche": "Digital Marketing 2024",
+      "audience": "People interested in digital marketing 2024",
+      "problem": "Need clear, practical resources for digital marketing 2024.",
+      "outcome": "Use a structured ebook for digital marketing 2024. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-mindful-living",
+    "title": "Mindful Living",
+    "templateTitle": "Mindful Living",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "ebooks",
+    "productType": "Ebook",
+    "description": "Imported preview cover for Mindful Living.",
+    "imagePath": "digital-products/ebooks/extra-mindful-living.webp",
+    "route": "/product-studio/create/ebook",
+    "prefill": {
+      "title": "Mindful Living",
+      "niche": "Mindful Living",
+      "audience": "People interested in mindful living",
+      "problem": "Need clear, practical resources for mindful living.",
+      "outcome": "Use a structured ebook for mindful living. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-leadership-principles",
+    "title": "Leadership Principles",
+    "templateTitle": "Leadership Principles",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "ebooks",
+    "productType": "Ebook",
+    "description": "Imported preview cover for Leadership Principles.",
+    "imagePath": "digital-products/ebooks/extra-leadership-principles.webp",
+    "route": "/product-studio/create/ebook",
+    "prefill": {
+      "title": "Leadership Principles",
+      "niche": "Leadership Principles",
+      "audience": "People interested in leadership principles",
+      "problem": "Need clear, practical resources for leadership principles.",
+      "outcome": "Use a structured ebook for leadership principles. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-ai-prompts-mega-pack",
+    "title": "AI Prompts Mega Pack",
+    "templateTitle": "AI Prompts Mega Pack",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "prompt-packs",
+    "productType": "Prompt Pack",
+    "description": "Imported preview cover for AI Prompts Mega Pack.",
+    "imagePath": "digital-products/prompt-packs/extra-ai-prompts-mega-pack.webp",
+    "route": "/product-studio/create/prompt-packs",
+    "prefill": {
+      "title": "AI Prompts Mega Pack",
+      "niche": "AI Prompts Mega Pack",
+      "audience": "People interested in ai prompts mega pack",
+      "problem": "Need clear, practical resources for ai prompts mega pack.",
+      "outcome": "Use a structured prompt pack for ai prompts mega pack. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-mini-course-creator-kit",
+    "title": "Mini Course Creator Kit",
+    "templateTitle": "Mini Course Creator Kit",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "templates",
+    "productType": "Document Template",
+    "description": "Imported preview cover for Mini Course Creator Kit.",
+    "imagePath": "digital-products/templates/extra-mini-course-creator-kit.webp",
+    "route": "/product-studio/create/templates",
+    "prefill": {
+      "title": "Mini Course Creator Kit",
+      "niche": "Mini Course Creator Kit",
+      "audience": "People interested in mini course creator kit",
+      "problem": "Need clear, practical resources for mini course creator kit.",
+      "outcome": "Use a structured document template for mini course creator kit. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-the-ai-revolution",
+    "title": "The AI Revolution",
+    "templateTitle": "The AI Revolution",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "ebooks",
+    "productType": "Ebook",
+    "description": "Imported preview cover for The AI Revolution.",
+    "imagePath": "digital-products/ebooks/extra-the-ai-revolution.webp",
+    "route": "/product-studio/create/ebook",
+    "prefill": {
+      "title": "The AI Revolution",
+      "niche": "The AI Revolution",
+      "audience": "People interested in the ai revolution",
+      "problem": "Need clear, practical resources for the ai revolution.",
+      "outcome": "Use a structured ebook for the ai revolution. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-30-day-fitness-challenge",
+    "title": "30 Day Fitness Challenge",
+    "templateTitle": "30 Day Fitness Challenge",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "challenges",
+    "productType": "Challenge",
+    "description": "Imported preview cover for 30 Day Fitness Challenge.",
+    "imagePath": "digital-products/challenges/extra-30-day-fitness-challenge.webp",
+    "route": "/product-studio/create/challenges",
+    "prefill": {
+      "title": "30 Day Fitness Challenge",
+      "niche": "30 Day Fitness Challenge",
+      "audience": "People interested in 30 day fitness challenge",
+      "problem": "Need clear, practical resources for 30 day fitness challenge.",
+      "outcome": "Use a structured challenge for 30 day fitness challenge. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-30-day-habit-tracker",
+    "title": "30 Day Habit Tracker",
+    "templateTitle": "30 Day Habit Tracker",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Imported preview cover for 30 Day Habit Tracker.",
+    "imagePath": "digital-products/planners/extra-30-day-habit-tracker.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "30 Day Habit Tracker",
+      "niche": "30 Day Habit Tracker",
+      "audience": "People interested in 30 day habit tracker",
+      "problem": "Need clear, practical resources for 30 day habit tracker.",
+      "outcome": "Use a structured planner for 30 day habit tracker. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-small-business-content-planner",
+    "title": "Small Business Content Planner",
+    "templateTitle": "Small Business Content Planner",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Imported preview cover for Small Business Content Planner.",
+    "imagePath": "digital-products/planners/extra-small-business-content-planner.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "Small Business Content Planner",
+      "niche": "Small Business Content Planner",
+      "audience": "People interested in small business content planner",
+      "problem": "Need clear, practical resources for small business content planner.",
+      "outcome": "Use a structured planner for small business content planner. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-resume-interview-kit",
+    "title": "Resume Interview Kit",
+    "templateTitle": "Resume Interview Kit",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "guides",
+    "productType": "Guide",
+    "description": "Imported preview cover for Resume Interview Kit.",
+    "imagePath": "digital-products/guides/extra-resume-interview-kit.webp",
+    "route": "/product-studio/create/guide",
+    "prefill": {
+      "title": "Resume Interview Kit",
+      "niche": "Resume Interview Kit",
+      "audience": "People interested in resume interview kit",
+      "problem": "Need clear, practical resources for resume interview kit.",
+      "outcome": "Use a structured guide for resume interview kit. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-life-reset-planner",
+    "title": "Life Reset Planner",
+    "templateTitle": "Life Reset Planner",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Imported preview cover for Life Reset Planner.",
+    "imagePath": "digital-products/planners/extra-life-reset-planner.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "Life Reset Planner",
+      "niche": "Life Reset Planner",
+      "audience": "People interested in life reset planner",
+      "problem": "Need clear, practical resources for life reset planner.",
+      "outcome": "Use a structured planner for life reset planner. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-small-business-tracker",
+    "title": "Small Business Tracker",
+    "templateTitle": "Small Business Tracker",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "spreadsheets",
+    "productType": "Spreadsheet",
+    "description": "Imported preview cover for Small Business Tracker.",
+    "imagePath": "digital-products/spreadsheets/extra-small-business-tracker.webp",
+    "route": "/product-studio/create/spreadsheets",
+    "prefill": {
+      "title": "Small Business Tracker",
+      "niche": "Small Business Tracker",
+      "audience": "People interested in small business tracker",
+      "problem": "Need clear, practical resources for small business tracker.",
+      "outcome": "Use a structured spreadsheet for small business tracker. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-side-hustle-startup-guide",
+    "title": "Side Hustle Startup Guide",
+    "templateTitle": "Side Hustle Startup Guide",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "guides",
+    "productType": "Guide",
+    "description": "Imported preview cover for Side Hustle Startup Guide.",
+    "imagePath": "digital-products/guides/extra-side-hustle-startup-guide.webp",
+    "route": "/product-studio/create/guide",
+    "prefill": {
+      "title": "Side Hustle Startup Guide",
+      "niche": "Side Hustle Startup Guide",
+      "audience": "People interested in side hustle startup guide",
+      "problem": "Need clear, practical resources for side hustle startup guide.",
+      "outcome": "Use a structured guide for side hustle startup guide. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-notion-second-brain-template",
+    "title": "Notion Second Brain Template",
+    "templateTitle": "Notion Second Brain Template",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "templates",
+    "productType": "Document Template",
+    "description": "Imported preview cover for Notion Second Brain Template.",
+    "imagePath": "digital-products/templates/extra-notion-second-brain-template.webp",
+    "route": "/product-studio/create/templates",
+    "prefill": {
+      "title": "Notion Second Brain Template",
+      "niche": "Notion Second Brain Template",
+      "audience": "People interested in notion second brain template",
+      "problem": "Need clear, practical resources for notion second brain template.",
+      "outcome": "Use a structured document template for notion second brain template. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": "Creates a PDF resource or layout guide, not an editable Canva or Notion file."
+  },
+  {
+    "id": "extra-etsy-seo-keyword-pack",
+    "title": "Etsy SEO Keyword Pack",
+    "templateTitle": "Etsy SEO Keyword Pack",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "templates",
+    "productType": "Document Template",
+    "description": "Imported preview cover for Etsy SEO Keyword Pack.",
+    "imagePath": "digital-products/templates/extra-etsy-seo-keyword-pack.webp",
+    "route": "/product-studio/create/templates",
+    "prefill": {
+      "title": "Etsy SEO Keyword Pack",
+      "niche": "Etsy SEO Keyword Pack",
+      "audience": "People interested in etsy seo keyword pack",
+      "problem": "Need clear, practical resources for etsy seo keyword pack.",
+      "outcome": "Use a structured document template for etsy seo keyword pack. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-grocery-meal-planner",
+    "title": "Grocery Meal Planner",
+    "templateTitle": "Grocery Meal Planner",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Imported preview cover for Grocery Meal Planner.",
+    "imagePath": "digital-products/planners/extra-grocery-meal-planner.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "Grocery Meal Planner",
+      "niche": "Grocery Meal Planner",
+      "audience": "People interested in grocery meal planner",
+      "problem": "Need clear, practical resources for grocery meal planner.",
+      "outcome": "Use a structured planner for grocery meal planner. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-adhd-productivity-planner",
+    "title": "ADHD Productivity Planner",
+    "templateTitle": "ADHD Productivity Planner",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "planners",
+    "productType": "Planner",
+    "description": "Imported preview cover for ADHD Productivity Planner.",
+    "imagePath": "digital-products/planners/extra-adhd-productivity-planner.webp",
+    "route": "/product-studio/create/planner",
+    "prefill": {
+      "title": "ADHD Productivity Planner",
+      "niche": "ADHD Productivity Planner",
+      "audience": "People interested in adhd productivity planner",
+      "problem": "Need clear, practical resources for adhd productivity planner.",
+      "outcome": "Use a structured planner for adhd productivity planner. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  },
+  {
+    "id": "extra-healthy-meal-plan-workbook",
+    "title": "Healthy Meal Plan Workbook",
+    "templateTitle": "Healthy Meal Plan Workbook",
+    "categories": [
+      "Digital Products"
+    ],
+    "category": "digital-products",
+    "subcategory": "workbooks",
+    "productType": "Workbook",
+    "description": "Imported preview cover for Healthy Meal Plan Workbook.",
+    "imagePath": "digital-products/workbooks/extra-healthy-meal-plan-workbook.webp",
+    "route": "/product-studio/create/workbook",
+    "prefill": {
+      "title": "Healthy Meal Plan Workbook",
+      "niche": "Healthy Meal Plan Workbook",
+      "audience": "People interested in healthy meal plan workbook",
+      "problem": "Need clear, practical resources for healthy meal plan workbook.",
+      "outcome": "Use a structured workbook for healthy meal plan workbook. Include actionable examples and relevant exercises or templates where appropriate.",
+      "language": "English"
+    },
+    "warning": ""
+  }
+]

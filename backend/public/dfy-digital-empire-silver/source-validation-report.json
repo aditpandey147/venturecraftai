@@ -1,0 +1,874 @@
+{
+  "targetCount": 50,
+  "completedCount": 50,
+  "pendingCount": 0,
+  "completedByCategory": {
+    "Ebooks": 5,
+    "Business & Lifestyle Guides": 5,
+    "Workbooks": 5,
+    "Planners": 5,
+    "Checklists": 5,
+    "Spreadsheets": 5,
+    "Business Templates": 5,
+    "AI Prompt Packs": 5,
+    "Mini Courses": 5,
+    "Challenges & Worksheets": 5
+  },
+  "checks": {
+    "individualZipIntegrity": "passed",
+    "existingManifestPaths": "passed",
+    "duplicateCoverFiles": 0,
+    "duplicateIndividualZipFiles": 0,
+    "pdfOpenAndPageCounts": "passed",
+    "customerFacingBrandingText": "excluded",
+    "coverArt": "Original generated portrait designs. File dimensions verified. Cover title typography checked by visual review of labeled previews.",
+    "visualPdfReview": "Representative rendered pages inspected across formats.",
+    "commercialLicenseStatus": "Proposed non-exclusive terms. Review and approval pending. commercialRights is false in manifest.",
+    "assetProvenance": "Original product copy and generated cover artwork. Supplied reference images were used as design inspiration. DejaVu PDF font notices included in customization guides.",
+    "standaloneImageFormat": "WEBP for all 50 application previews and 50 high-resolution customer covers"
+  },
+  "products": [
+    {
+      "id": "dfy-silver-001",
+      "title": "The AI Side Hustle Handbook",
+      "pdfPageCount": 31,
+      "interactiveFieldCount": 0,
+      "zipBytes": 966508,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-002",
+      "title": "Healthy Habits for Everyday Life",
+      "pdfPageCount": 31,
+      "interactiveFieldCount": 0,
+      "zipBytes": 952059,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-003",
+      "title": "The Ultimate Productivity Blueprint",
+      "pdfPageCount": 31,
+      "interactiveFieldCount": 0,
+      "zipBytes": 1052059,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-004",
+      "title": "Personal Finance for Beginners",
+      "pdfPageCount": 31,
+      "interactiveFieldCount": 0,
+      "zipBytes": 1075988,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-005",
+      "title": "The Freelancing Success Handbook",
+      "pdfPageCount": 31,
+      "interactiveFieldCount": 0,
+      "zipBytes": 1119876,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-006",
+      "title": "Start Your Own Cleaning Business",
+      "pdfPageCount": 25,
+      "interactiveFieldCount": 0,
+      "zipBytes": 924248,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-007",
+      "title": "The Digital Product Seller's Guide",
+      "pdfPageCount": 25,
+      "interactiveFieldCount": 0,
+      "zipBytes": 976054,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-008",
+      "title": "Social Media Marketing for Small Businesses",
+      "pdfPageCount": 25,
+      "interactiveFieldCount": 0,
+      "zipBytes": 998352,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-009",
+      "title": "The Home Organization Guide",
+      "pdfPageCount": 25,
+      "interactiveFieldCount": 0,
+      "zipBytes": 1087302,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-010",
+      "title": "Personal Branding Made Simple",
+      "pdfPageCount": 25,
+      "interactiveFieldCount": 0,
+      "zipBytes": 1086915,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-011",
+      "title": "Business Idea Validation Workbook",
+      "pdfPageCount": 22,
+      "interactiveFieldCount": 37,
+      "zipBytes": 1051152,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-012",
+      "title": "Personal Growth Workbook",
+      "pdfPageCount": 22,
+      "interactiveFieldCount": 37,
+      "zipBytes": 1014461,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-013",
+      "title": "Financial Wellness Workbook",
+      "pdfPageCount": 22,
+      "interactiveFieldCount": 37,
+      "zipBytes": 924146,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-014",
+      "title": "Entrepreneur Mindset Workbook",
+      "pdfPageCount": 22,
+      "interactiveFieldCount": 37,
+      "zipBytes": 995552,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-015",
+      "title": "Goal Setting and Achievement Workbook",
+      "pdfPageCount": 22,
+      "interactiveFieldCount": 37,
+      "zipBytes": 1035504,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-016",
+      "title": "90-Day Business Planner",
+      "pdfPageCount": 46,
+      "interactiveFieldCount": 0,
+      "zipBytes": 888605,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-017",
+      "title": "Cooking and Weekly Meal Planner",
+      "pdfPageCount": 39,
+      "interactiveFieldCount": 0,
+      "zipBytes": 1351834,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-018",
+      "title": "Ultimate Fitness Planner",
+      "pdfPageCount": 43,
+      "interactiveFieldCount": 0,
+      "zipBytes": 926195,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-019",
+      "title": "Social Media Content Planner",
+      "pdfPageCount": 39,
+      "interactiveFieldCount": 0,
+      "zipBytes": 959381,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-020",
+      "title": "Daily Productivity Planner",
+      "pdfPageCount": 41,
+      "interactiveFieldCount": 0,
+      "zipBytes": 806786,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-021",
+      "title": "Small Business Launch Checklist",
+      "pdfPageCount": 11,
+      "interactiveFieldCount": 0,
+      "zipBytes": 1017262,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-022",
+      "title": "Digital Product Launch Checklist",
+      "pdfPageCount": 11,
+      "interactiveFieldCount": 0,
+      "zipBytes": 948330,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-023",
+      "title": "Website Launch Checklist",
+      "pdfPageCount": 11,
+      "interactiveFieldCount": 0,
+      "zipBytes": 758698,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-024",
+      "title": "Ultimate Travel Preparation Checklist",
+      "pdfPageCount": 11,
+      "interactiveFieldCount": 0,
+      "zipBytes": 1011312,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-025",
+      "title": "Home Cleaning and Organization Checklist",
+      "pdfPageCount": 11,
+      "interactiveFieldCount": 0,
+      "zipBytes": 908460,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-026",
+      "title": "Personal Budget and Expense Tracker",
+      "pdfPageCount": 3,
+      "interactiveFieldCount": 0,
+      "zipBytes": 850132,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-027",
+      "title": "Small Business Income and Expense Tracker",
+      "pdfPageCount": 3,
+      "interactiveFieldCount": 0,
+      "zipBytes": 926741,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-028",
+      "title": "Freelance Client and Payment Tracker",
+      "pdfPageCount": 3,
+      "interactiveFieldCount": 0,
+      "zipBytes": 1064987,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-029",
+      "title": "Digital Product Sales Dashboard",
+      "pdfPageCount": 3,
+      "interactiveFieldCount": 0,
+      "zipBytes": 860799,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-030",
+      "title": "Inventory and Profit Tracker",
+      "pdfPageCount": 3,
+      "interactiveFieldCount": 0,
+      "zipBytes": 803627,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-031",
+      "title": "Professional Client Onboarding Kit",
+      "pdfPageCount": 7,
+      "interactiveFieldCount": 0,
+      "zipBytes": 788824,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-032",
+      "title": "Business Proposal Template Pack",
+      "pdfPageCount": 7,
+      "interactiveFieldCount": 0,
+      "zipBytes": 914362,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-033",
+      "title": "Small Business Marketing Plan",
+      "pdfPageCount": 8,
+      "interactiveFieldCount": 0,
+      "zipBytes": 1139237,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-034",
+      "title": "Brand Strategy Template Kit",
+      "pdfPageCount": 8,
+      "interactiveFieldCount": 0,
+      "zipBytes": 993770,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-035",
+      "title": "Service Pricing and Invoice Template Kit",
+      "pdfPageCount": 7,
+      "interactiveFieldCount": 0,
+      "zipBytes": 963113,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-036",
+      "title": "300 AI Marketing Prompts",
+      "pdfPageCount": 82,
+      "interactiveFieldCount": 0,
+      "zipBytes": 1018502,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-037",
+      "title": "250 AI Prompts for Entrepreneurs",
+      "pdfPageCount": 65,
+      "interactiveFieldCount": 0,
+      "zipBytes": 1165746,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-038",
+      "title": "200 AI Social Media Content Prompts",
+      "pdfPageCount": 52,
+      "interactiveFieldCount": 0,
+      "zipBytes": 1076475,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-039",
+      "title": "150 AI Prompts for Digital Product Creators",
+      "pdfPageCount": 42,
+      "interactiveFieldCount": 0,
+      "zipBytes": 854998,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-040",
+      "title": "200 AI Productivity and Business Prompts",
+      "pdfPageCount": 52,
+      "interactiveFieldCount": 0,
+      "zipBytes": 936919,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-041",
+      "title": "Digital Marketing Fundamentals",
+      "pdfPageCount": 23,
+      "interactiveFieldCount": 0,
+      "zipBytes": 929107,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-042",
+      "title": "Freelancing for Beginners",
+      "pdfPageCount": 23,
+      "interactiveFieldCount": 0,
+      "zipBytes": 992992,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-043",
+      "title": "Build Your Personal Brand",
+      "pdfPageCount": 23,
+      "interactiveFieldCount": 0,
+      "zipBytes": 967838,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-044",
+      "title": "Email Marketing Essentials",
+      "pdfPageCount": 23,
+      "interactiveFieldCount": 0,
+      "zipBytes": 983421,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-045",
+      "title": "Digital Product Creation Masterclass",
+      "pdfPageCount": 23,
+      "interactiveFieldCount": 0,
+      "zipBytes": 759599,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-046",
+      "title": "30-Day Productivity Challenge",
+      "pdfPageCount": 15,
+      "interactiveFieldCount": 0,
+      "zipBytes": 956871,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-047",
+      "title": "30-Day Money Saving Challenge",
+      "pdfPageCount": 16,
+      "interactiveFieldCount": 0,
+      "zipBytes": 964771,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-048",
+      "title": "21-Day Healthy Habits Challenge",
+      "pdfPageCount": 13,
+      "interactiveFieldCount": 0,
+      "zipBytes": 931997,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-049",
+      "title": "30-Day Content Creation Challenge",
+      "pdfPageCount": 15,
+      "interactiveFieldCount": 0,
+      "zipBytes": 860374,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "dfy-silver-050",
+      "title": "Business Growth Worksheet Bundle",
+      "pdfPageCount": 13,
+      "interactiveFieldCount": 0,
+      "zipBytes": 907365,
+      "previewPixels": [
+        800,
+        1200
+      ],
+      "customerCoverPixels": [
+        1024,
+        1536
+      ]
+    }
+  ],
+  "pending": [],
+  "spreadsheetChecks": [
+    {
+      "id": "dfy-silver-026",
+      "cachedSampleResults": [
+        3200,
+        962,
+        2238
+      ],
+      "nativeCharts": 1,
+      "formulaErrors": 0,
+      "externalReferences": 0
+    },
+    {
+      "id": "dfy-silver-027",
+      "cachedSampleResults": [
+        1500,
+        267,
+        1233
+      ],
+      "nativeCharts": 1,
+      "formulaErrors": 0,
+      "externalReferences": 0
+    },
+    {
+      "id": "dfy-silver-028",
+      "cachedSampleResults": [
+        1810,
+        1050,
+        760,
+        400
+      ],
+      "nativeCharts": 1,
+      "formulaErrors": 0,
+      "externalReferences": 0
+    },
+    {
+      "id": "dfy-silver-029",
+      "cachedSampleResults": [
+        276,
+        27,
+        19,
+        19,
+        211
+      ],
+      "nativeCharts": 1,
+      "formulaErrors": 0,
+      "externalReferences": 0
+    },
+    {
+      "id": "dfy-silver-030",
+      "cachedSampleResults": [
+        19,
+        90,
+        514,
+        215,
+        299,
+        2,
+        0
+      ],
+      "nativeCharts": 1,
+      "formulaErrors": 0,
+      "externalReferences": 0
+    }
+  ],
+  "promptCountChecks": [
+    {
+      "id": "dfy-silver-036",
+      "expected": 300,
+      "verified": 300
+    },
+    {
+      "id": "dfy-silver-037",
+      "expected": 250,
+      "verified": 250
+    },
+    {
+      "id": "dfy-silver-038",
+      "expected": 200,
+      "verified": 200
+    },
+    {
+      "id": "dfy-silver-039",
+      "expected": 150,
+      "verified": 150
+    },
+    {
+      "id": "dfy-silver-040",
+      "expected": 200,
+      "verified": 200
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+# ENV
+.env
+.env.local
+.env.*.local
+*.env
+backend/.env
+frontend/.env
+
+# DEPENDENCIES
+node_modules/
+*/node_modules/
+
+# BUILD
+dist/
+build/
+*/dist/
+*/build/
+
+# LOGS
+logs/
+*.log
+
+# UPLOADS
+uploads/
+*/uploads/
+
+# OS / EDITOR
+.DS_Store
+.vscode/
+.idea/
+
+# PM2
+.pm2/
