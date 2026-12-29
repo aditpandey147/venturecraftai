@@ -15,20 +15,13 @@ import {
   Settings,
   LogOut,
   ChevronDown,
-  Sparkles,
   Menu,
   X,
   Gift,
   Building2,
-  Lightbulb,
-  Tag,
   LayoutGrid,
   Infinity,
-  Wand2,
-  Briefcase,
   Package,
-  Layers,
-  ShoppingBag,
   Compass,
   BriefcaseBusiness,
   Palette,
@@ -46,8 +39,6 @@ import {
 const THEME = {
   sidebarBg: "linear-gradient(180deg, #100a2b 0%, #19113e 100%)",
   sidebarBorder: "#30254f",
-  brandPink: "#b65bf5",
-  brandInk: "#ffffff",
   navDefault: "#f5f2ff",
   navIcon: "#f0ebff",
   navHoverBg: "#2b1b50",
@@ -55,16 +46,10 @@ const THEME = {
   navActiveText: "#ffffff",
   navActiveShadow: "0 2px 8px rgba(75, 30, 160, .22)",
   navActiveBorder: "rgba(165, 115, 255, .18)",
-  sectionText: "#c6b8e9",
   divider: "#352854",
   dropdownBg: "#21163f",
   dropdownBorder: "#30254f",
-  proCardBg: "linear-gradient(135deg, #442080, #211043)",
-  proCardBorder: "#8555d0",
   violet: "#c69aff",
-  pink: "#b85af4",
-  gold: "#ffd637",
-  goldFill: "#ffdf62",
   ink: "#ffffff",
   muted: "#c3b7dd",
 };
@@ -125,9 +110,11 @@ const Sidebar = () => {
   }, [isMobileOpen]);
 
   useEffect(() => {
-    document.body.style.overflow = isMobileOpen ? "hidden" : "unset";
+    if (!isMobileOpen) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
     return () => {
-      document.body.style.overflow = "unset";
+      document.body.style.overflow = previousOverflow;
     };
   }, [isMobileOpen]);
 
@@ -138,9 +125,9 @@ const Sidebar = () => {
         setPlanLoading(true);
         const response = await api.get("/plans");
         if (response.data && response.data.length > 0) {
-          const planIds = user.planId || [1];
+          const planIds = Array.isArray(user.planId) ? user.planId : [user.planId];
           const highestPlanId = Math.max(...planIds);
-          const plan = response.data.find((p) => p.planId === highestPlanId);
+          const plan = response.data.find((p) => Number(p.planId) === highestPlanId);
           setPlanName(plan ? plan.name : user?.planName || "Free");
         }
       } catch (error) {
@@ -178,7 +165,7 @@ const Sidebar = () => {
     },
 
     {
-      path: "/design-studio",
+      path: "/designe-studio",
       label: "AI Design Studio",
       icon: Palette,
       show: true,
@@ -212,13 +199,13 @@ const Sidebar = () => {
       path: "/marketplace-mastery",
       label: "Marketplace Mastery",
       icon: Store,
-      show: has("Marketplace Mastery"),
+      show: has("MarketplaceMastery"),
     },
     {
       path: "/client-profit-finder",
       label: "AI Client Profit Finder",
       icon: Users,
-      show: has("Client Profit Finder"),
+      show: has("ClientProfitFinder"),
     },
     {
       path: "/traffic-marketing",
@@ -234,7 +221,7 @@ const Sidebar = () => {
     },
     {
       path: "/dfy-empire",
-      label: "DFY Empire ",
+      label: "DFY Empire",
       icon: Package,
       show: has("DFYDigitalEmpireSilver"),
     },
@@ -255,23 +242,18 @@ const Sidebar = () => {
       icon: GraduationCap,
       label: "Training",
       show: true,
-      target: "_blank",
     },
     {
       path: "/upgrades",
       icon: Rocket,
       label: "Upgrades",
       show: true,
-      target: "_blank",
-      external: true,
-      href: "https://www.podcastai.live/upgrades",
     },
     {
       path: "/support",
       icon: Headset,
       label: "Support",
       show: true,
-      target: "_blank",
     },
   ];
 
@@ -286,12 +268,11 @@ const Sidebar = () => {
     navigate("/login");
   };
 
-  const toggleDropdown = () => setIsDropdownOpen(!isDropdownOpen);
-  const toggleMobileSidebar = () => setIsMobileOpen(!isMobileOpen);
+  const toggleDropdown = () => setIsDropdownOpen((open) => !open);
+  const toggleMobileSidebar = () => setIsMobileOpen((open) => !open);
   const closeMobileSidebar = () => setIsMobileOpen(false);
 
   const visibleNavItems = navItems.filter((item) => item.show);
-  const isExternalLink = (item) => item.external === true;
 
   // shared nav link styles (padding-based, no fixed height)
   const navLinkBase = {
@@ -303,7 +284,7 @@ const Sidebar = () => {
     fontSize: 16,
     textDecoration: "none",
     margin: "0 0 4px",
-    whiteSpace: "nowrap",
+    whiteSpace: "normal",
     transition:
       "background-color .18s ease, color .18s ease, box-shadow .18s ease",
   };
@@ -425,8 +406,8 @@ const Sidebar = () => {
           {logo ? (
             <img
               src={logo}
-              alt="AI Party Product Factory"
-              className="shrink-0 object-contain"
+              alt="VentureCraft AI"
+              className="min-w-0 max-w-full object-contain"
               style={{ width: 280, height: 80 }}
             />
           ) : (
@@ -470,30 +451,6 @@ const Sidebar = () => {
             {visibleNavItems.map((item) => {
               const Icon = item.icon;
 
-              if (isExternalLink(item)) {
-                return (
-                  <a
-                    key={item.path}
-                    href={item.href}
-                    className="vc-nav-link"
-                    target={item.target || "_blank"}
-                    rel="noopener noreferrer"
-                    onClick={closeMobileSidebar}
-                    style={{
-                      ...navLinkBase,
-                      color: THEME.navDefault,
-                      fontWeight: 500,
-                    }}
-                  >
-                    <Icon
-                      size={23}
-                      strokeWidth={2.1}
-                      style={{ color: THEME.navIcon, flexShrink: 0 }}
-                    />
-                    <span>{item.label}</span>
-                  </a>
-                );
-              }
 
               return (
                 <NavLink
@@ -528,6 +485,7 @@ const Sidebar = () => {
 
         {/* USER */}
         <div
+          ref={dropdownRef}
           className="shrink-0"
           style={{
             padding: "12px 16px 16px",
@@ -595,7 +553,7 @@ const Sidebar = () => {
                       fontWeight: 500,
                     }}
                   >
-                    {planName?.replace(/^Complyzo\s+/, "") || "Free"}
+                    {planName?.replace(/^VentureCraft AI\s+/, "") || "Free"}
                   </span>
                 )}
               </div>
@@ -614,7 +572,6 @@ const Sidebar = () => {
 
           {isDropdownOpen && (
             <div
-              ref={dropdownRef}
               className="absolute left-3 right-3 z-50 overflow-hidden"
               style={{
                 bottom: 90,
