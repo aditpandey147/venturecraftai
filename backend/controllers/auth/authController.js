@@ -8,14 +8,14 @@ const bcrypt = require('bcryptjs');
 // FEATURE COMPUTATION — inline
 // ============================================================
 const PLAN_ACCESS = {
-  Unlimited:        [3, 4], 
-  DesignStudio:     [5],  
-  BusinessStudio:   [6, 7],
-  BundleEmpire:     [8],   
-  TrafficMax:       [9, 10],
-  dfyPartyProduct:  [11, 12],
-  agencyLicense:    [13],    
-  resellerLicense:  [14],  
+  Unlimited:                [3, 4],
+  MarketplaceMastery:    [5, 6],
+  ClientProfitFinder:   [7],
+  TrafficMarketingSilver:   [8],
+  SalesPageStudio:          [9, 10],
+  DFYDigitalEmpireSilver:   [11, 12],
+  agencyLicense:            [13],
+  resellerLicense:          [14],
 };
 
 function computeFeatures(user) {
