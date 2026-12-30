@@ -165,7 +165,7 @@ const Sidebar = () => {
     },
 
     {
-      path: "/designe-studio",
+      path: "/design-studio",
       label: "AI Design Studio",
       icon: Palette,
       show: true,
