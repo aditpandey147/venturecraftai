@@ -31,6 +31,7 @@ import {
   Users,
   Megaphone,
   Layout,
+  ShoppingCart,
 } from "lucide-react";
 
 // ================================================================
@@ -125,9 +126,13 @@ const Sidebar = () => {
         setPlanLoading(true);
         const response = await api.get("/plans");
         if (response.data && response.data.length > 0) {
-          const planIds = Array.isArray(user.planId) ? user.planId : [user.planId];
+          const planIds = Array.isArray(user.planId)
+            ? user.planId
+            : [user.planId];
           const highestPlanId = Math.max(...planIds);
-          const plan = response.data.find((p) => Number(p.planId) === highestPlanId);
+          const plan = response.data.find(
+            (p) => Number(p.planId) === highestPlanId,
+          );
           setPlanName(plan ? plan.name : user?.planName || "Free");
         }
       } catch (error) {
@@ -165,7 +170,7 @@ const Sidebar = () => {
     },
 
     {
-      path: "/design-studio",
+      path: "/designe-studio",
       label: "AI Design Studio",
       icon: Palette,
       show: true,
@@ -180,6 +185,12 @@ const Sidebar = () => {
       path: "/template-library",
       label: "Template Library",
       icon: LayoutGrid,
+      show: true,
+    },
+    {
+      path: "/selling-hub",
+      label: "Selling Hub",
+      icon: ShoppingCart,
       show: true,
     },
 
@@ -450,7 +461,6 @@ const Sidebar = () => {
           <div>
             {visibleNavItems.map((item) => {
               const Icon = item.icon;
-
 
               return (
                 <NavLink
