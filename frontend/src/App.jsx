@@ -27,6 +27,7 @@ import ProductStudio from "./pages/ProductStudio";
 import TemplateLibrary from "./pages/TemplateLibrary";
 import MyProjects from "./pages/MyProjects";
 import ProductStudioCreate from "./pages/ProductStudioCreate";
+import SellingHub from "./pages/SellingHub";
 
 //oto
 import Unlimited from "./pages/otos/Unlimited";
@@ -72,6 +73,7 @@ const Layout = ({ children }) => {
     "/design-studio",
     "/product-studio",
     "/template-library",
+    "/selling-hub",
     "/my-projects",
     "/unlimited",
     "/marketplace-mastery",
@@ -221,6 +223,15 @@ function App() {
               element={
                 <PrivateRoute>
                   <ProductStudioCreate />
+                </PrivateRoute>
+              }
+            />
+
+            <Route
+              path="/selling-hub"
+              element={
+                <PrivateRoute>
+                  <SellingHub />
                 </PrivateRoute>
               }
             />
